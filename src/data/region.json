@@ -1,0 +1,9 @@
+{
+  "id": "san-francisco",
+  "name": "San Francisco",
+  "state": "California",
+  "supervisorDistricts": 11,
+  "officialElectionsUrl": "https://sfelections.org/",
+  "futureElectionsUrl": "https://www.sf.gov/future",
+  "candidatesUrl": "https://www.sf.gov/candidates-november-3-2026-general-election"
+}

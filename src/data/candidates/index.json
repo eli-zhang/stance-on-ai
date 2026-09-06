@@ -1,0 +1,362 @@
+[
+  {
+    "id": "us-rep-ca11-connie-chan",
+    "name": "Connie Chan",
+    "incumbent": false,
+    "party": "Democratic",
+    "contestId": "us-rep-ca11"
+  },
+  {
+    "id": "us-rep-ca11-scott-wiener",
+    "name": "Scott Wiener",
+    "incumbent": false,
+    "party": "Democratic",
+    "contestId": "us-rep-ca11"
+  },
+  {
+    "id": "us-rep-ca15-charles-hoelter",
+    "name": "Charles Hoelter",
+    "incumbent": false,
+    "party": null,
+    "contestId": "us-rep-ca15"
+  },
+  {
+    "id": "us-rep-ca15-kevin-mullin",
+    "name": "Kevin Mullin",
+    "incumbent": true,
+    "party": "Democratic",
+    "contestId": "us-rep-ca15"
+  },
+  {
+    "id": "asm-d17-matt-haney",
+    "name": "Matt Haney",
+    "incumbent": true,
+    "party": "Democratic",
+    "contestId": "assembly-d17"
+  },
+  {
+    "id": "asm-d17-manuel-noris-barrera",
+    "name": "Manuel Noris-Barrera",
+    "incumbent": false,
+    "party": null,
+    "contestId": "assembly-d17"
+  },
+  {
+    "id": "asm-d19-catherine-stefani",
+    "name": "Catherine Stefani",
+    "incumbent": true,
+    "party": "Democratic",
+    "contestId": "assembly-d19"
+  },
+  {
+    "id": "asm-d19-philip-louis-wing",
+    "name": "Philip Louis Wing",
+    "incumbent": false,
+    "party": null,
+    "contestId": "assembly-d19"
+  },
+  {
+    "id": "bart-d8-sara-barz",
+    "name": "Sara Barz",
+    "incumbent": false,
+    "party": null,
+    "contestId": "bart-d8"
+  },
+  {
+    "id": "assessor-joaquin-torres",
+    "name": "Joaquín Torres",
+    "incumbent": true,
+    "party": "Nonpartisan",
+    "contestId": "assessor-recorder"
+  },
+  {
+    "id": "pd-manohar-raju",
+    "name": "Manohar Raju",
+    "incumbent": true,
+    "party": "Nonpartisan",
+    "contestId": "public-defender"
+  },
+  {
+    "id": "supervisor-d2-nicholas-berg",
+    "name": "Nicholas Berg",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d2"
+  },
+  {
+    "id": "supervisor-d2-guy-mccoy",
+    "name": "Guy McCoy",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d2"
+  },
+  {
+    "id": "supervisor-d2-monthanus-ratanapakdee",
+    "name": "Monthanus Ratanapakdee",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d2"
+  },
+  {
+    "id": "supervisor-d2-stephen-sherrill",
+    "name": "Stephen Sherrill",
+    "incumbent": true,
+    "party": "Democratic",
+    "contestId": "supervisor-d2",
+    "ballotDesignation": "Incumbent Supervisor"
+  },
+  {
+    "id": "supervisor-d4-albert-chow",
+    "name": "Albert Chow",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d4"
+  },
+  {
+    "id": "supervisor-d4-jeremy-julian-greco",
+    "name": "Jeremy Julian Greco",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d4"
+  },
+  {
+    "id": "supervisor-d4-alan-wong",
+    "name": "Alan Wong",
+    "incumbent": true,
+    "party": "Democratic",
+    "contestId": "supervisor-d4",
+    "ballotDesignation": "Incumbent Supervisor"
+  },
+  {
+    "id": "supervisor-d6-alex-behrend",
+    "name": "Alex Behrend",
+    "incumbent": false,
+    "party": "Democratic",
+    "contestId": "supervisor-d6"
+  },
+  {
+    "id": "supervisor-d6-matt-dorsey",
+    "name": "Matt Dorsey",
+    "incumbent": true,
+    "party": "Democratic",
+    "contestId": "supervisor-d6",
+    "ballotDesignation": "Incumbent Supervisor"
+  },
+  {
+    "id": "supervisor-d8-gary-mccoy",
+    "name": "Gary McCoy",
+    "incumbent": false,
+    "party": "Republican",
+    "contestId": "supervisor-d8"
+  },
+  {
+    "id": "supervisor-d8-michael-t-nguyen",
+    "name": "Michael T. Nguyen",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d8"
+  },
+  {
+    "id": "supervisor-d8-darshini-patel",
+    "name": "Darshini Patel",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d8"
+  },
+  {
+    "id": "supervisor-d8-emanuel-manny-yekutiel",
+    "name": "Emanuel \"Manny\" Yekutiel",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d8"
+  },
+  {
+    "id": "supervisor-d10-pearci-pj-bastiany-iii",
+    "name": "Pearci \"PJ\" Bastiany III",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d10"
+  },
+  {
+    "id": "supervisor-d10-dionjay-dj-brookter",
+    "name": "Dionjay (DJ) Brookter",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d10"
+  },
+  {
+    "id": "supervisor-d10-deandra-bryant",
+    "name": "Deandra Bryant",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d10"
+  },
+  {
+    "id": "supervisor-d10-theo-ellington",
+    "name": "Theo Ellington",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d10"
+  },
+  {
+    "id": "supervisor-d10-jr-eppler",
+    "name": "J.R. Eppler",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d10"
+  },
+  {
+    "id": "supervisor-d10-ellsworth-ell-m-jennison-jr",
+    "name": "Ellsworth \"Ell\" M. Jennison, Jr.",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d10"
+  },
+  {
+    "id": "supervisor-d10-mike-trouble-lin",
+    "name": "Mike Trouble Lin",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d10"
+  },
+  {
+    "id": "supervisor-d10-jamo-muhammad",
+    "name": "Jamo Muhammad",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d10"
+  },
+  {
+    "id": "supervisor-d10-jessica-pessecow",
+    "name": "Jessica Pessecow",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d10"
+  },
+  {
+    "id": "supervisor-d10-shawn-m-richard",
+    "name": "Shawn M. Richard",
+    "incumbent": false,
+    "party": null,
+    "contestId": "supervisor-d10"
+  },
+  {
+    "id": "boe-autumn-brown-garibay",
+    "name": "Autumn Brown Garibay",
+    "incumbent": false,
+    "party": null,
+    "contestId": "board-of-education"
+  },
+  {
+    "id": "boe-virginia-cheung",
+    "name": "Virginia Cheung",
+    "incumbent": false,
+    "party": null,
+    "contestId": "board-of-education"
+  },
+  {
+    "id": "boe-alida-fisher",
+    "name": "Alida Fisher",
+    "incumbent": false,
+    "party": null,
+    "contestId": "board-of-education"
+  },
+  {
+    "id": "boe-ryan-hazelton",
+    "name": "Ryan Hazelton",
+    "incumbent": false,
+    "party": null,
+    "contestId": "board-of-education"
+  },
+  {
+    "id": "boe-phil-kim",
+    "name": "Phil Kim",
+    "incumbent": false,
+    "party": null,
+    "contestId": "board-of-education"
+  },
+  {
+    "id": "boe-laurance-lee",
+    "name": "Laurance Lee",
+    "incumbent": false,
+    "party": null,
+    "contestId": "board-of-education"
+  },
+  {
+    "id": "boe-reina-tello",
+    "name": "Reina Tello",
+    "incumbent": false,
+    "party": null,
+    "contestId": "board-of-education"
+  },
+  {
+    "id": "boe-tim-tung",
+    "name": "Tim Tung",
+    "incumbent": false,
+    "party": null,
+    "contestId": "board-of-education"
+  },
+  {
+    "id": "ccc-elijah-ball",
+    "name": "Elijah Ball",
+    "incumbent": false,
+    "party": null,
+    "contestId": "community-college"
+  },
+  {
+    "id": "ccc-rome-moses-jones",
+    "name": "Rome Moses Jones",
+    "incumbent": false,
+    "party": null,
+    "contestId": "community-college"
+  },
+  {
+    "id": "ccc-monroe-lace",
+    "name": "Monroe Lace",
+    "incumbent": false,
+    "party": null,
+    "contestId": "community-college"
+  },
+  {
+    "id": "ccc-leah-lacroix",
+    "name": "Leah LaCroix",
+    "incumbent": false,
+    "party": null,
+    "contestId": "community-college"
+  },
+  {
+    "id": "ccc-jeremy-lee",
+    "name": "Jeremy Lee",
+    "incumbent": false,
+    "party": null,
+    "contestId": "community-college"
+  },
+  {
+    "id": "ccc-bunny-mcfadden",
+    "name": "Bunny McFadden",
+    "incumbent": false,
+    "party": null,
+    "contestId": "community-college"
+  },
+  {
+    "id": "ccc-erwin-tam",
+    "name": "Erwin Tam",
+    "incumbent": false,
+    "party": null,
+    "contestId": "community-college"
+  },
+  {
+    "id": "ccc-lisa-wynn",
+    "name": "Lisa Wynn",
+    "incumbent": false,
+    "party": null,
+    "contestId": "community-college"
+  },
+  {
+    "id": "ccc-partial-term-ruth-ferguson",
+    "name": "Ruth Ferguson",
+    "incumbent": false,
+    "party": null,
+    "contestId": "community-college-partial-term"
+  }
+]

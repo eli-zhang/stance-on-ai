@@ -1,0 +1,374 @@
+{
+  "id": "2026-11-03-general",
+  "date": "2026-11-03",
+  "name": "November 3, 2026 General Election",
+  "link": "https://www.sf.gov/candidates-november-3-2026-general-election",
+  "regionId": "san-francisco",
+  "rosterAsOf": "2026-09-06",
+  "researchStatus": "partial",
+  "contests": [
+    {
+      "id": "us-rep-ca11",
+      "title": "United States Representative, District 11",
+      "level": "federal",
+      "district": 11,
+      "candidateIds": [
+        "us-rep-ca11-connie-chan",
+        "us-rep-ca11-scott-wiener"
+      ]
+    },
+    {
+      "id": "us-rep-ca15",
+      "title": "United States Representative, District 15",
+      "level": "federal",
+      "district": 15,
+      "candidateIds": [
+        "us-rep-ca15-charles-hoelter",
+        "us-rep-ca15-kevin-mullin"
+      ]
+    },
+    {
+      "id": "assembly-d17",
+      "title": "State Assemblymember, District 17",
+      "level": "state",
+      "district": 17,
+      "candidateIds": [
+        "asm-d17-matt-haney",
+        "asm-d17-manuel-noris-barrera"
+      ]
+    },
+    {
+      "id": "assembly-d19",
+      "title": "State Assemblymember, District 19",
+      "level": "state",
+      "district": 19,
+      "candidateIds": [
+        "asm-d19-catherine-stefani",
+        "asm-d19-philip-louis-wing"
+      ]
+    },
+    {
+      "id": "bart-d8",
+      "title": "BART Board, District 8",
+      "level": "state",
+      "district": 8,
+      "candidateIds": [
+        "bart-d8-sara-barz"
+      ]
+    },
+    {
+      "id": "assessor-recorder",
+      "title": "Assessor-Recorder",
+      "level": "local",
+      "candidateIds": [
+        "assessor-joaquin-torres"
+      ]
+    },
+    {
+      "id": "public-defender",
+      "title": "Public Defender",
+      "level": "local",
+      "candidateIds": [
+        "pd-manohar-raju"
+      ]
+    },
+    {
+      "id": "supervisor-d2",
+      "title": "Board of Supervisors, District 2",
+      "level": "local",
+      "district": 2,
+      "rankedChoice": true,
+      "candidateIds": [
+        "supervisor-d2-nicholas-berg",
+        "supervisor-d2-guy-mccoy",
+        "supervisor-d2-monthanus-ratanapakdee",
+        "supervisor-d2-stephen-sherrill"
+      ]
+    },
+    {
+      "id": "supervisor-d4",
+      "title": "Board of Supervisors, District 4",
+      "level": "local",
+      "district": 4,
+      "rankedChoice": true,
+      "candidateIds": [
+        "supervisor-d4-albert-chow",
+        "supervisor-d4-jeremy-julian-greco",
+        "supervisor-d4-alan-wong"
+      ]
+    },
+    {
+      "id": "supervisor-d6",
+      "title": "Board of Supervisors, District 6",
+      "level": "local",
+      "district": 6,
+      "rankedChoice": true,
+      "candidateIds": [
+        "supervisor-d6-alex-behrend",
+        "supervisor-d6-matt-dorsey"
+      ]
+    },
+    {
+      "id": "supervisor-d8",
+      "title": "Board of Supervisors, District 8",
+      "level": "local",
+      "district": 8,
+      "rankedChoice": true,
+      "candidateIds": [
+        "supervisor-d8-gary-mccoy",
+        "supervisor-d8-michael-t-nguyen",
+        "supervisor-d8-darshini-patel",
+        "supervisor-d8-emanuel-manny-yekutiel"
+      ]
+    },
+    {
+      "id": "supervisor-d10",
+      "title": "Board of Supervisors, District 10",
+      "level": "local",
+      "district": 10,
+      "rankedChoice": true,
+      "candidateIds": [
+        "supervisor-d10-pearci-pj-bastiany-iii",
+        "supervisor-d10-dionjay-dj-brookter",
+        "supervisor-d10-deandra-bryant",
+        "supervisor-d10-theo-ellington",
+        "supervisor-d10-jr-eppler",
+        "supervisor-d10-ellsworth-ell-m-jennison-jr",
+        "supervisor-d10-mike-trouble-lin",
+        "supervisor-d10-jamo-muhammad",
+        "supervisor-d10-jessica-pessecow",
+        "supervisor-d10-shawn-m-richard"
+      ]
+    },
+    {
+      "id": "board-of-education",
+      "title": "Board of Education",
+      "level": "local",
+      "seats": 3,
+      "candidateIds": [
+        "boe-autumn-brown-garibay",
+        "boe-virginia-cheung",
+        "boe-alida-fisher",
+        "boe-ryan-hazelton",
+        "boe-phil-kim",
+        "boe-laurance-lee",
+        "boe-reina-tello",
+        "boe-tim-tung"
+      ]
+    },
+    {
+      "id": "community-college",
+      "title": "Community College Board",
+      "level": "local",
+      "seats": 3,
+      "candidateIds": [
+        "ccc-elijah-ball",
+        "ccc-rome-moses-jones",
+        "ccc-monroe-lace",
+        "ccc-leah-lacroix",
+        "ccc-jeremy-lee",
+        "ccc-bunny-mcfadden",
+        "ccc-erwin-tam",
+        "ccc-lisa-wynn"
+      ]
+    },
+    {
+      "id": "community-college-partial-term",
+      "title": "Community College Board Partial Term",
+      "level": "local",
+      "candidateIds": [
+        "ccc-partial-term-ruth-ferguson"
+      ]
+    },
+    {
+      "id": "governor",
+      "title": "Governor",
+      "level": "state",
+      "isMeasure": false,
+      "candidateIds": []
+    },
+    {
+      "id": "lt-governor",
+      "title": "Lieutenant Governor",
+      "level": "state",
+      "isMeasure": false,
+      "candidateIds": []
+    },
+    {
+      "id": "secretary-of-state",
+      "title": "Secretary of State",
+      "level": "state",
+      "isMeasure": false,
+      "candidateIds": []
+    },
+    {
+      "id": "controller",
+      "title": "Controller",
+      "level": "state",
+      "isMeasure": false,
+      "candidateIds": []
+    },
+    {
+      "id": "treasurer",
+      "title": "Treasurer",
+      "level": "state",
+      "isMeasure": false,
+      "candidateIds": []
+    },
+    {
+      "id": "attorney-general",
+      "title": "Attorney General",
+      "level": "state",
+      "isMeasure": false,
+      "candidateIds": []
+    },
+    {
+      "id": "insurance-commissioner",
+      "title": "Insurance Commissioner",
+      "level": "state",
+      "isMeasure": false,
+      "candidateIds": []
+    },
+    {
+      "id": "superintendent",
+      "title": "State Superintendent of Public Instruction",
+      "level": "state",
+      "isMeasure": false,
+      "candidateIds": []
+    },
+    {
+      "id": "boe-d2",
+      "title": "Board of Equalization Member, District 2",
+      "level": "state",
+      "isMeasure": false,
+      "candidateIds": []
+    },
+    {
+      "id": "court-of-appeal",
+      "title": "Justice, Court of Appeal",
+      "level": "state",
+      "isMeasure": false,
+      "candidateIds": []
+    },
+    {
+      "id": "state-measures",
+      "title": "State and regional ballot measures",
+      "level": "state",
+      "isMeasure": true,
+      "candidateIds": []
+    },
+    {
+      "id": "local-measures",
+      "title": "Local ballot measures",
+      "level": "local",
+      "isMeasure": true,
+      "candidateIds": []
+    }
+  ],
+  "sourceSnapshot": {
+    "source": "SF.gov Candidates - November 3, 2026, General Election",
+    "checkedOn": "2026-09-06",
+    "qualifiedOrFiledCandidates": {
+      "us-rep-ca11": [
+        "Connie Chan",
+        "Scott Wiener"
+      ],
+      "us-rep-ca15": [
+        "Charles Hoelter",
+        "Kevin Mullin"
+      ],
+      "assembly-d17": [
+        "Matt Haney",
+        "Manuel Noris-Barrera"
+      ],
+      "assembly-d19": [
+        "Catherine Stefani",
+        "Philip Louis Wing"
+      ],
+      "assessor-recorder": [
+        "Joaquin Torres"
+      ],
+      "public-defender": [
+        "Manohar Raju"
+      ],
+      "supervisor-d2": [
+        "Nicholas Berg",
+        "Guy McCoy",
+        "Monthanus Ratanapakdee",
+        "Stephen Sherrill"
+      ],
+      "supervisor-d4": [
+        "Albert Chow",
+        "Jeremy Julian Greco",
+        "Alan Wong"
+      ],
+      "supervisor-d6": [
+        "Alex Behrend",
+        "Matt Dorsey"
+      ],
+      "supervisor-d8": [
+        "Gary McCoy",
+        "Michael T. Nguyen",
+        "Darshini Patel",
+        "Emanuel \"Manny\" Yekutiel"
+      ],
+      "supervisor-d10": [
+        "Pearci \"PJ\" Bastiany III",
+        "Dionjay (DJ) Brookter",
+        "Deandra Bryant",
+        "Theo Ellington",
+        "J.R. Eppler",
+        "Ellsworth \"Ell\" M. Jennison, Jr.",
+        "Mike Trouble Lin",
+        "Jamo Muhammad",
+        "Jessica Pessecow",
+        "Shawn M. Richard"
+      ],
+      "board-of-education": [
+        "Autumn Brown Garibay",
+        "Virginia Cheung",
+        "Alida Fisher",
+        "Ryan Hazelton",
+        "Phil Kim",
+        "Laurance Lee",
+        "Reina Tello",
+        "Tim Tung"
+      ],
+      "community-college": [
+        "Elijah Ball",
+        "Rome Moses Jones",
+        "Monroe Lace",
+        "Leah LaCroix",
+        "Jeremy Lee",
+        "Bunny McFadden",
+        "Erwin Tam",
+        "Lisa Wynn"
+      ],
+      "community-college-partial-term": [
+        "Ruth Ferguson"
+      ],
+      "bart-d8": [
+        "Sara Barz"
+      ]
+    },
+    "futureElectionsSource": {
+      "source": "SF.gov Future Elections",
+      "checkedOn": "2026-09-06",
+      "election": "November 3, 2026 General Election",
+      "addedEmptyContests": [
+        "governor",
+        "lt-governor",
+        "secretary-of-state",
+        "controller",
+        "treasurer",
+        "attorney-general",
+        "insurance-commissioner",
+        "superintendent",
+        "boe-d2",
+        "court-of-appeal",
+        "state-measures",
+        "local-measures"
+      ]
+    }
+  }
+}
