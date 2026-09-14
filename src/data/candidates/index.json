@@ -17,7 +17,7 @@
     "id": "us-rep-ca15-charles-hoelter",
     "name": "Charles Hoelter",
     "incumbent": false,
-    "party": null,
+    "party": "Republican",
     "contestId": "us-rep-ca15"
   },
   {
@@ -38,7 +38,7 @@
     "id": "asm-d17-manuel-noris-barrera",
     "name": "Manuel Noris-Barrera",
     "incumbent": false,
-    "party": null,
+    "party": "Republican",
     "contestId": "assembly-d17"
   },
   {
@@ -52,7 +52,7 @@
     "id": "asm-d19-philip-louis-wing",
     "name": "Philip Louis Wing",
     "incumbent": false,
-    "party": null,
+    "party": "Republican",
     "contestId": "assembly-d19"
   },
   {
@@ -358,5 +358,579 @@
     "incumbent": false,
     "party": null,
     "contestId": "community-college-partial-term"
+  },
+  {
+    "id": "governor-xavier-becerra",
+    "name": "Xavier Becerra",
+    "incumbent": false,
+    "party": "Democratic",
+    "contestId": "governor"
+  },
+  {
+    "id": "governor-steve-hilton",
+    "name": "Steve Hilton",
+    "incumbent": false,
+    "party": "Republican",
+    "contestId": "governor"
+  },
+  {
+    "id": "lt-governor-fiona-ma",
+    "name": "Fiona Ma",
+    "incumbent": false,
+    "party": "Democratic",
+    "contestId": "lt-governor"
+  },
+  {
+    "id": "lt-governor-gloria-romero",
+    "name": "Gloria Romero",
+    "incumbent": false,
+    "party": "Republican",
+    "contestId": "lt-governor"
+  },
+  {
+    "id": "sec-of-state-shirley-weber",
+    "name": "Shirley N. Weber",
+    "incumbent": true,
+    "party": "Democratic",
+    "contestId": "secretary-of-state"
+  },
+  {
+    "id": "sec-of-state-donald-wagner",
+    "name": "Donald P. Wagner",
+    "incumbent": false,
+    "party": "Republican",
+    "contestId": "secretary-of-state"
+  },
+  {
+    "id": "controller-malia-cohen",
+    "name": "Malia M. Cohen",
+    "incumbent": true,
+    "party": "Democratic",
+    "contestId": "controller"
+  },
+  {
+    "id": "controller-herb-morgan",
+    "name": "Herb W Morgan",
+    "incumbent": false,
+    "party": "Republican",
+    "contestId": "controller"
+  },
+  {
+    "id": "treasurer-eleni-kounalakis",
+    "name": "Eleni Kounalakis",
+    "incumbent": false,
+    "party": "Democratic",
+    "contestId": "treasurer"
+  },
+  {
+    "id": "treasurer-jennifer-hawks",
+    "name": "Jennifer Hawks",
+    "incumbent": false,
+    "party": "Republican",
+    "contestId": "treasurer"
+  },
+  {
+    "id": "attorney-general-rob-bonta",
+    "name": "Rob Bonta",
+    "incumbent": true,
+    "party": "Democratic",
+    "contestId": "attorney-general"
+  },
+  {
+    "id": "attorney-general-michael-gates",
+    "name": "Michael E. Gates",
+    "incumbent": false,
+    "party": "Republican",
+    "contestId": "attorney-general"
+  },
+  {
+    "id": "insurance-commissioner-ben-allen",
+    "name": "Ben Allen",
+    "incumbent": false,
+    "party": "Democratic",
+    "contestId": "insurance-commissioner"
+  },
+  {
+    "id": "insurance-commissioner-jane-kim",
+    "name": "Jane Kim",
+    "incumbent": false,
+    "party": "Democratic",
+    "contestId": "insurance-commissioner"
+  },
+  {
+    "id": "superintendent-richard-barrera",
+    "name": "Richard Barrera",
+    "incumbent": false,
+    "party": "Non-Partisan",
+    "contestId": "superintendent"
+  },
+  {
+    "id": "superintendent-sonja-shaw",
+    "name": "Sonja Shaw",
+    "incumbent": false,
+    "party": "Non-Partisan",
+    "contestId": "superintendent"
+  },
+  {
+    "id": "boe-d2-sally-lieber",
+    "name": "Sally J. Lieber",
+    "incumbent": true,
+    "party": "Democratic",
+    "contestId": "boe-d2"
+  },
+  {
+    "id": "boe-d2-john-pimentel",
+    "name": "John Pimentel",
+    "incumbent": false,
+    "party": "Democratic",
+    "contestId": "boe-d2"
+  },
+  {
+    "id": "court-of-appeal-kelli-evans",
+    "name": "Kelli M. Evans",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-joshua-groban",
+    "name": "Joshua Groban",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-charles-smiley",
+    "name": "Charles A. Smiley",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-kathleen-banke",
+    "name": "Kathleen M. Banke",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-monique-wilson",
+    "name": "Monique Langhorne Wilson",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-therese-stewart",
+    "name": "Therese M. Stewart",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-tara-desautels",
+    "name": "Tara M. Desautels",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-michelle-kim",
+    "name": "Michelle C. Kim",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-gregory-weingart",
+    "name": "Gregory J. Weingart",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-ioana-petrou",
+    "name": "Ioana Petrou",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-victor-rodriguez",
+    "name": "Victor A. Rodriguez",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-tracie-brown",
+    "name": "Tracie L. Brown",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-mark-simons",
+    "name": "Mark Simons",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-danny-chou",
+    "name": "Danny Y. Chou",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-gordon-burns",
+    "name": "Gordon Burns",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-steve-goorvitch",
+    "name": "Steve Goorvitch",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-anne-richardson",
+    "name": "Anne Richardson",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-rashida-adams",
+    "name": "Rashida A. Adams",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-mark-hanasono",
+    "name": "Mark Hanasono",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-helen-zukin",
+    "name": "Helen Zukin",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-audra-mori",
+    "name": "Audra M. Mori",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-nicholas-daum",
+    "name": "Nicholas Daum",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-armen-tamzarian",
+    "name": "Armen Tamzarian",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-brian-hoffstadt",
+    "name": "Brian M. Hoffstadt",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-tari-cody",
+    "name": "Tari L. Cody",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-kenneth-yegan",
+    "name": "Kenneth R. Yegan",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-gonzalo-martinez",
+    "name": "Gonzalo C. Martinez",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-natalie-stone",
+    "name": "Natalie Stone",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-john-wiley",
+    "name": "John Wiley",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-matthew-scherb",
+    "name": "Matthew A. Scherb",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-victor-viramontes",
+    "name": "Victor G. Viramontes",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-laurie-earl",
+    "name": "Laurie Earl",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-shama-mesiwala",
+    "name": "Shama Mesiwala",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-david-sapp",
+    "name": "David B. Sapp",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-lauri-damrell",
+    "name": "Lauri Damrell",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-stacy-eurie",
+    "name": "Stacy Boulware Eurie",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-aimee-feinberg",
+    "name": "Aimee A. Feinberg",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-jonathan-renner",
+    "name": "Jonathan Renner",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-eran-bermudez",
+    "name": "Erán M. Bermudez",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-jose-castillo",
+    "name": "José S. Castillo",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-truc-do",
+    "name": "Truc T. Do",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-lisa-rodriguez",
+    "name": "Lisa Rodriguez",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-david-rubin",
+    "name": "David M. Rubin",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-william-dato",
+    "name": "William S. Dato",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-julia-kelety",
+    "name": "Julia C. Kelety",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-corey-lee",
+    "name": "Corey G. Lee",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-arlan-harrell",
+    "name": "Arlan L. Harrell",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-michael-raphael",
+    "name": "Michael J. Raphael",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-joanne-motoike",
+    "name": "Joanne Motoike",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-nathan-scott",
+    "name": "Nathan R. Scott",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-juliet-macauley",
+    "name": "Juliet O. Macaulay",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-martha-gooding",
+    "name": "Martha K. Gooding",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-thomas-delaney",
+    "name": "Thomas A. Delaney",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-deborah-servino",
+    "name": "Deborah C. Servino",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-sonny-sandhu",
+    "name": "Sonny S. Sandhu",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-amy-guerra",
+    "name": "Amy K. Guerra",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-kathleen-meehan",
+    "name": "Kathleen A. Meehan",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-mark-snauffer",
+    "name": "Mark W. Snauffer",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-thomas-desantos",
+    "name": "Thomas Desantos",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-daniel-bromberg",
+    "name": "Daniel H. Bromberg",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-charles-wilson-ii",
+    "name": "Charles E. Wilson II",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-charles-adams",
+    "name": "Charles F. Adams",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-frederick-chung",
+    "name": "Frederick S. Chung",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
+  },
+  {
+    "id": "court-of-appeal-allison-marston",
+    "name": "Allison Marston Danner",
+    "incumbent": false,
+    "party": null,
+    "contestId": "court-of-appeal"
   }
 ]

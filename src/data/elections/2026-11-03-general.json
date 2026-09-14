@@ -185,70 +185,162 @@
       "title": "Governor",
       "level": "state",
       "isMeasure": false,
-      "candidateIds": []
+      "candidateIds": [
+        "governor-xavier-becerra",
+        "governor-steve-hilton"
+      ]
     },
     {
       "id": "lt-governor",
       "title": "Lieutenant Governor",
       "level": "state",
       "isMeasure": false,
-      "candidateIds": []
+      "candidateIds": [
+        "lt-governor-fiona-ma",
+        "lt-governor-gloria-romero"
+      ]
     },
     {
       "id": "secretary-of-state",
       "title": "Secretary of State",
       "level": "state",
       "isMeasure": false,
-      "candidateIds": []
+      "candidateIds": [
+        "sec-of-state-shirley-weber",
+        "sec-of-state-donald-wagner"
+      ]
     },
     {
       "id": "controller",
       "title": "Controller",
       "level": "state",
       "isMeasure": false,
-      "candidateIds": []
+      "candidateIds": [
+        "controller-malia-cohen",
+        "controller-herb-morgan"
+      ]
     },
     {
       "id": "treasurer",
       "title": "Treasurer",
       "level": "state",
       "isMeasure": false,
-      "candidateIds": []
+      "candidateIds": [
+        "treasurer-eleni-kounalakis",
+        "treasurer-jennifer-hawks"
+      ]
     },
     {
       "id": "attorney-general",
       "title": "Attorney General",
       "level": "state",
       "isMeasure": false,
-      "candidateIds": []
+      "candidateIds": [
+        "attorney-general-rob-bonta",
+        "attorney-general-michael-gates"
+      ]
     },
     {
       "id": "insurance-commissioner",
       "title": "Insurance Commissioner",
       "level": "state",
       "isMeasure": false,
-      "candidateIds": []
+      "candidateIds": [
+        "insurance-commissioner-ben-allen",
+        "insurance-commissioner-jane-kim"
+      ]
     },
     {
       "id": "superintendent",
       "title": "State Superintendent of Public Instruction",
       "level": "state",
       "isMeasure": false,
-      "candidateIds": []
+      "candidateIds": [
+        "superintendent-richard-barrera",
+        "superintendent-sonja-shaw"
+      ]
     },
     {
       "id": "boe-d2",
       "title": "Board of Equalization Member, District 2",
       "level": "state",
       "isMeasure": false,
-      "candidateIds": []
+      "candidateIds": [
+        "boe-d2-sally-lieber",
+        "boe-d2-john-pimentel"
+      ]
     },
     {
       "id": "court-of-appeal",
       "title": "Justice, Court of Appeal",
       "level": "state",
       "isMeasure": false,
-      "candidateIds": []
+      "candidateIds": [
+        "court-of-appeal-kelli-evans",
+        "court-of-appeal-joshua-groban",
+        "court-of-appeal-charles-smiley",
+        "court-of-appeal-kathleen-banke",
+        "court-of-appeal-monique-wilson",
+        "court-of-appeal-therese-stewart",
+        "court-of-appeal-tara-desautels",
+        "court-of-appeal-michelle-kim",
+        "court-of-appeal-gregory-weingart",
+        "court-of-appeal-ioana-petrou",
+        "court-of-appeal-victor-rodriguez",
+        "court-of-appeal-tracie-brown",
+        "court-of-appeal-mark-simons",
+        "court-of-appeal-danny-chou",
+        "court-of-appeal-gordon-burns",
+        "court-of-appeal-steve-goorvitch",
+        "court-of-appeal-anne-richardson",
+        "court-of-appeal-rashida-adams",
+        "court-of-appeal-mark-hanasono",
+        "court-of-appeal-helen-zukin",
+        "court-of-appeal-audra-mori",
+        "court-of-appeal-nicholas-daum",
+        "court-of-appeal-armen-tamzarian",
+        "court-of-appeal-brian-hoffstadt",
+        "court-of-appeal-tari-cody",
+        "court-of-appeal-kenneth-yegan",
+        "court-of-appeal-gonzalo-martinez",
+        "court-of-appeal-natalie-stone",
+        "court-of-appeal-john-wiley",
+        "court-of-appeal-matthew-scherb",
+        "court-of-appeal-victor-viramontes",
+        "court-of-appeal-laurie-earl",
+        "court-of-appeal-shama-mesiwala",
+        "court-of-appeal-david-sapp",
+        "court-of-appeal-lauri-damrell",
+        "court-of-appeal-stacy-eurie",
+        "court-of-appeal-aimee-feinberg",
+        "court-of-appeal-jonathan-renner",
+        "court-of-appeal-eran-bermudez",
+        "court-of-appeal-jose-castillo",
+        "court-of-appeal-truc-do",
+        "court-of-appeal-lisa-rodriguez",
+        "court-of-appeal-david-rubin",
+        "court-of-appeal-william-dato",
+        "court-of-appeal-julia-kelety",
+        "court-of-appeal-corey-lee",
+        "court-of-appeal-arlan-harrell",
+        "court-of-appeal-michael-raphael",
+        "court-of-appeal-joanne-motoike",
+        "court-of-appeal-nathan-scott",
+        "court-of-appeal-juliet-macauley",
+        "court-of-appeal-martha-gooding",
+        "court-of-appeal-thomas-delaney",
+        "court-of-appeal-deborah-servino",
+        "court-of-appeal-sonny-sandhu",
+        "court-of-appeal-amy-guerra",
+        "court-of-appeal-kathleen-meehan",
+        "court-of-appeal-mark-snauffer",
+        "court-of-appeal-thomas-desantos",
+        "court-of-appeal-daniel-bromberg",
+        "court-of-appeal-charles-wilson-ii",
+        "court-of-appeal-charles-adams",
+        "court-of-appeal-frederick-chung",
+        "court-of-appeal-allison-marston"
+      ]
     },
     {
       "id": "state-measures",
@@ -286,7 +378,7 @@
         "Philip Louis Wing"
       ],
       "assessor-recorder": [
-        "Joaquin Torres"
+        "Joaquín Torres"
       ],
       "public-defender": [
         "Manohar Raju"
@@ -347,6 +439,108 @@
       "community-college-partial-term": [
         "Ruth Ferguson"
       ],
+      "governor": [
+        "Xavier Becerra",
+        "Steve Hilton"
+      ],
+      "lt-governor": [
+        "Fiona Ma",
+        "Gloria Romero"
+      ],
+      "secretary-of-state": [
+        "Shirley N. Weber",
+        "Donald P. Wagner"
+      ],
+      "controller": [
+        "Malia M. Cohen",
+        "Herb W Morgan"
+      ],
+      "treasurer": [
+        "Eleni Kounalakis",
+        "Jennifer Hawks"
+      ],
+      "attorney-general": [
+        "Rob Bonta",
+        "Michael E. Gates"
+      ],
+      "insurance-commissioner": [
+        "Ben Allen",
+        "Jane Kim"
+      ],
+      "superintendent": [
+        "Richard Barrera",
+        "Sonja Shaw"
+      ],
+      "boe-d2": [
+        "Sally J. Lieber",
+        "John Pimentel"
+      ],
+      "court-of-appeal": [
+        "Kelli M. Evans",
+        "Joshua Groban",
+        "Charles A. Smiley",
+        "Kathleen M. Banke",
+        "Monique Langhorne Wilson",
+        "Therese M. Stewart",
+        "Tara M. Desautels",
+        "Michelle C. Kim",
+        "Gregory J. Weingart",
+        "Ioana Petrou",
+        "Victor A. Rodriguez",
+        "Tracie L. Brown",
+        "Mark Simons",
+        "Danny Y. Chou",
+        "Gordon Burns",
+        "Steve Goorvitch",
+        "Anne Richardson",
+        "Rashida A. Adams",
+        "Mark Hanasono",
+        "Helen Zukin",
+        "Audra M. Mori",
+        "Nicholas Daum",
+        "Armen Tamzarian",
+        "Brian M. Hoffstadt",
+        "Tari L. Cody",
+        "Kenneth R. Yegan",
+        "Gonzalo C. Martinez",
+        "Natalie Stone",
+        "John Wiley",
+        "Matthew A. Scherb",
+        "Victor G. Viramontes",
+        "Laurie Earl",
+        "Shama Mesiwala",
+        "David B. Sapp",
+        "Lauri Damrell",
+        "Stacy Boulware Eurie",
+        "Aimee A. Feinberg",
+        "Jonathan Renner",
+        "Erán M. Bermudez",
+        "José S. Castillo",
+        "Truc T. Do",
+        "Lisa Rodriguez",
+        "David M. Rubin",
+        "William S. Dato",
+        "Julia C. Kelety",
+        "Corey G. Lee",
+        "Arlan L. Harrell",
+        "Michael J. Raphael",
+        "Joanne Motoike",
+        "Nathan R. Scott",
+        "Juliet O. Macaulay",
+        "Martha K. Gooding",
+        "Thomas A. Delaney",
+        "Deborah C. Servino",
+        "Sonny S. Sandhu",
+        "Amy K. Guerra",
+        "Kathleen A. Meehan",
+        "Mark W. Snaufer",
+        "Thomas Desantos",
+        "Daniel H. Bromberg",
+        "Charles E. Wilson II",
+        "Charles F. Adams",
+        "Frederick S. Chung",
+        "Allison Marston Danner"
+      ],
       "bart-d8": [
         "Sara Barz"
       ]
@@ -355,20 +549,7 @@
       "source": "SF.gov Future Elections",
       "checkedOn": "2026-09-06",
       "election": "November 3, 2026 General Election",
-      "addedEmptyContests": [
-        "governor",
-        "lt-governor",
-        "secretary-of-state",
-        "controller",
-        "treasurer",
-        "attorney-general",
-        "insurance-commissioner",
-        "superintendent",
-        "boe-d2",
-        "court-of-appeal",
-        "state-measures",
-        "local-measures"
-      ]
+      "addedEmptyContests": []
     }
   }
 }
