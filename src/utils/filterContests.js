@@ -27,16 +27,18 @@ export function filterContests(contests, { district, searchQuery }) {
 
       const filteredCandidates = query
         ? candidates.filter(({ candidate, contest: c, stance }) => {
-            const haystack = [
-              candidate.name,
-              c.title,
-              stance.summary,
-              ...(stance.indicators || []),
-            ]
-              .join(' ')
-              .toLowerCase();
-            return haystack.includes(query);
-          })
+          const summaryText = Array.isArray(stance.summary)
+            ? stance.summary.map((s) => (typeof s === 'string' ? s : s.text || '')).join(' ')
+            : (stance.summary || '');
+          const haystack = [
+            candidate.name,
+            c.title,
+            summaryText,
+          ]
+            .join(' ')
+            .toLowerCase();
+          return haystack.includes(query);
+        })
         : candidates;
 
       if (filteredCandidates.length === 0) {

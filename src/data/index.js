@@ -2,7 +2,6 @@ import election from './elections/2026-11-03-general.json';
 import candidates from './candidates/index.json';
 import stances from './stances/index.json';
 import region from './region.json';
-import glossary from './glossary.json';
 
 const candidateMap = Object.fromEntries(candidates.map((c) => [c.id, c]));
 
@@ -14,10 +13,6 @@ export function getRegion() {
   return region;
 }
 
-export function getGlossary() {
-  return glossary;
-}
-
 export function getCandidate(id) {
   return candidateMap[id] || null;
 }
@@ -27,7 +22,6 @@ export function getStance(candidateId) {
     candidateId,
     researchStatus: 'pending',
     summary: 'Research on this candidate has not yet been completed.',
-    indicators: ['research_pending'],
     topics: [],
     lastResearched: null,
   };

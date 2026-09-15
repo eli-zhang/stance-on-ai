@@ -41,7 +41,7 @@ export default function Hero() {
       <Container>
         <Title>Stance on AI</Title>
         <Lead>
-          If you care about how your elected officials treat AI, you can use this information to decide who to vote for.
+          Info on each candidate's stance on AI, specific to San Francisco.
         </Lead>
         <Meta>
           <Link href={election.link} target="_blank" rel="noopener noreferrer">{election.name}</Link> · Roster as of {election.rosterAsOf}

@@ -70,7 +70,7 @@ export default function GuidePage() {
       <Hero />
       {election.researchStatus === 'partial' && (
         <Alert variant="info" className="mb-0 rounded-0 text-center" style={{ backgroundColor: '#ac9999', color: '#fff', border: 'none' }}>
-          We're still working on updating candidate info.
+          Research is in progress! We're starting from the top of the ballot and working our way down.
         </Alert>
       )}
       <DistrictFinder district={district} onDistrictChange={selectDistrict} />

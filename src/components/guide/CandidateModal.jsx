@@ -1,11 +1,6 @@
 import { Modal, Badge } from 'react-bootstrap';
-import StanceIcons from '../stances/StanceIcons';
 import SourceList from '../stances/SourceList';
-
-const TOPIC_LABELS = {
-  government_ai_use: 'Government use of AI',
-  ai_regulation: 'AI regulation',
-};
+import StanceSummary from '../stances/StanceSummary';
 
 export default function CandidateModal({ show, onHide, candidate, contest, stance }) {
   if (!candidate) return null;
@@ -28,11 +23,11 @@ export default function CandidateModal({ show, onHide, candidate, contest, stanc
         </div>
         {stance && (
           <>
-            <StanceIcons indicators={stance.indicators} />
-            <p className="mt-3">{stance.summary}</p>
-            {stance.topics?.map((topic) => (
-              <div key={topic.topic} className="mb-3">
-                <h6>{TOPIC_LABELS[topic.topic] || topic.topic}</h6>
+            <div className="mt-3 mb-3">
+              <StanceSummary summary={stance.summary} />
+            </div>
+            {stance.topics?.map((topic, i) => (
+              <div key={topic.topic || i} className="mb-3">
                 <p className="small mb-1">{topic.evidence}</p>
                 <SourceList sources={topic.sources} />
               </div>
