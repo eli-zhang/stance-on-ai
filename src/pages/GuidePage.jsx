@@ -1,13 +1,13 @@
 import { useMemo, useState, useCallback } from 'react';
 import styled from 'styled-components';
 import { Container, Alert } from 'react-bootstrap';
-import Footer from '../components/layout/Footer';
 import Hero from '../components/guide/Hero';
 import DistrictFinder from '../components/guide/DistrictFinder';
 import SearchBar from '../components/search/SearchBar';
 import RaceSection from '../components/guide/RaceSection';
 import CandidateModal from '../components/guide/CandidateModal';
 import Methodology from '../components/guide/Methodology';
+import SectionTitle from '../components/guide/SectionTitle';
 import useDistrict from '../hooks/useDistrict';
 import { getElection, LEVEL_ORDER, LEVEL_LABELS } from '../data';
 import { filterContests, groupContestsByLevel } from '../utils/filterContests';
@@ -18,11 +18,13 @@ const RacesSection = styled.section`
 `;
 
 const LevelHeading = styled.h2`
-  font-family: 'Georgia', serif;
-  font-size: 1.75rem;
+  font-family: 'Newsreader', serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #4c4c4cff;
   margin: 2rem 0 1.5rem;
   padding-bottom: 0.5rem;
-  border-bottom: 2px solid #1a1a2e;
+  border-bottom: 2px solid #4c4c4cff;
 
   &:first-child {
     margin-top: 0;
@@ -77,7 +79,7 @@ export default function GuidePage() {
       <SearchBar searchQuery={searchQuery} onSearchChange={setSearchQuery} />
       <RacesSection id="races">
         <Container>
-          <h2 className="visually-hidden">Election races</h2>
+          <SectionTitle number={2}>Review the candidates</SectionTitle>
           {LEVEL_ORDER.map((level) => {
             const contests = grouped[level];
             if (!contests?.length) return null;
@@ -102,7 +104,6 @@ export default function GuidePage() {
         </Container>
       </RacesSection>
       <Methodology researchStatus={election.researchStatus} />
-      <Footer />
       <CandidateModal
         show={modal.show}
         onHide={handleCloseModal}

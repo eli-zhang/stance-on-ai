@@ -172,7 +172,7 @@
         "text": "Introduced CHATBOT Act bill (still unpassed) to prevent AI from providing medical/legal advice without disclosing that it is unlicensed."
       },
       {
-        "sentiment": "neutral_positive",
+        "sentiment": "neutral",
         "text": "Introduced Affordable Innovation for the Grid Act, which proposes that AI be used to improve the power grid."
       }
     ],
@@ -270,7 +270,7 @@
   "asm-d17-manuel-noris-barrera": {
     "candidateId": "asm-d17-manuel-noris-barrera",
     "researchStatus": "completed",
-    "summary": "None available. No stance on AI from campaign website. Limited public profile due to being a write-in candidate with only 468 votes versus Matt Haney's 106,260. Noris-Barrera is a real estate businessman.",
+    "summary": "None available. No stance on AI from campaign website. Noris-Barrera is a real estate businessman.",
     "topics": [],
     "lastResearched": "2026-09"
   },

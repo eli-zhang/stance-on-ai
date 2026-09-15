@@ -36,12 +36,6 @@ function SentimentIndicator({ sentiment }) {
           <Bullet $color="#d32f2f">●</Bullet>/<Bullet $color="#2e7d32">●</Bullet>
         </span>
       );
-    case 'neutral_positive':
-      return (
-        <span style={{ whiteSpace: 'nowrap' }}>
-          <Bullet $color="#8a5a36">●</Bullet> to <Bullet $color="#2e7d32">●</Bullet>
-        </span>
-      );
     default:
       return null;
   }

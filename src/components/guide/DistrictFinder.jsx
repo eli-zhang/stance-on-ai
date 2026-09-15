@@ -1,17 +1,12 @@
 import styled from 'styled-components';
 import { Container, Form } from 'react-bootstrap';
 import { getRegion } from '../../data';
+import SectionTitle from './SectionTitle';
 
 const Section = styled.section`
   padding: 2.5rem 0;
   background: #fafaf8;
   border-bottom: 1px solid #e8e8e4;
-`;
-
-const Heading = styled.h2`
-  font-family: 'Georgia', serif;
-  font-size: 1.5rem;
-  margin-bottom: 0.75rem;
 `;
 
 const HelpText = styled.p`
@@ -31,7 +26,7 @@ export default function DistrictFinder({ district, onDistrictChange }) {
   return (
     <Section id="district">
       <Container>
-        <Heading>Find your district</Heading>
+        <SectionTitle number={1}>Find your district</SectionTitle>
         <HelpText>
           {region.name} has {region.supervisorDistricts} supervisor districts.
           Filter to your district to only see relevant candidates.
