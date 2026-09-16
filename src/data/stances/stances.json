@@ -18,7 +18,7 @@
     ],
     "topics": [
       {
-        "topic": "worker_protections",
+        "topic": "Worker Protections",
         "evidence": "Committed to make sure workers and unions have a seat at the table before AI companies can discipline or replace them, protecting intellectual property of workers and creatives, and cosponsoring the No Robot Bosses Act (H.R. 6371) and AI-Related Job Impacts Clarity Act (H.R. 9352).",
         "sources": [
           {
@@ -34,7 +34,7 @@
         ]
       },
       {
-        "topic": "ai_regulation",
+        "topic": "AI Regulation",
         "evidence": "Advocates for federal guardrails to prevent automating healthcare, transportation, law, finance, and social services without proper safety reviews and human oversight. Pledges to prioritize antitrust enforcement, mandate privacy protection for workers and youth, direct federal funding to AI safety research at energy labs, and cosponsor the Sectoral AI Governance Act (H.R. 9125).",
         "sources": [
           {
@@ -50,7 +50,7 @@
         ]
       },
       {
-        "topic": "energy_infrastructure",
+        "topic": "Energy and Infrastructure",
         "evidence": "Calls for an immediate moratorium on data centers that increase utility costs or jeopardize the environment (cosponsoring H.R. 9442), getting AI companies to pay the full cost of energy and infrastructure, and requiring large-scale AI infrastructure to be paired with clean energy.",
         "sources": [
           {
@@ -74,7 +74,7 @@
     "summary": [
       {
         "sentiment": "negative",
-        "text": "Wiener campaign created an AI chatbot mocking opponent Connie Chen."
+        "text": "Wiener campaign created an AI chatbot mocking opponent Connie Chan."
       },
       {
         "sentiment": "neutral",
@@ -82,7 +82,7 @@
       },
       {
         "sentiment": "positive",
-        "text": "Authored SB 1047 (failed bill), requiring AI companies to publish and follow safety protocols, have a \"killswitch,\" hire 3rd party auditors; and protecting whistleblowers."
+        "text": "Authored SB 1047 (failed bill), requiring AI companies to publish and follow safety protocols, have a \"killswitch,\" hire third-party auditors, and protect whistleblowers."
       },
       {
         "sentiment": "positive",
@@ -91,7 +91,7 @@
     ],
     "topics": [
       {
-        "topic": "ai_regulation",
+        "topic": "AI Regulation",
         "evidence": "Authored SB 1047 requiring AI companies to publish and follow safety protocols, provide killswitches, hire third-party auditors, and protect whistleblowers for models exceeding $100M in training costs and 10^26 FLOPs (vetoed by Governor Newsom). Authored and passed SB 53 (Transparency in Frontier Artificial Intelligence Act) establishing CalCompute and requiring frontier AI companies to publish risk frameworks.",
         "sources": [
           {
@@ -117,7 +117,7 @@
         ]
       },
       {
-        "topic": "campaign_finance_industry_ties",
+        "topic": "Campaign Finance and Industry Ties",
         "evidence": "Funded for $500,000 by Public First, a PAC backed by Anthropic. SB 1047 was supported by Anthropic and Elon Musk, but opposed by OpenAI.",
         "sources": [
           {
@@ -128,7 +128,7 @@
         ]
       },
       {
-        "topic": "campaign_use_of_ai",
+        "topic": "Campaign Use of AI",
         "evidence": "Wiener campaign created an AI chatbot website mocking opponent Connie Chan.",
         "sources": [
           {
@@ -139,7 +139,7 @@
         ]
       },
       {
-        "topic": "energy_infrastructure",
+        "topic": "Energy and Infrastructure",
         "evidence": "Opposes a datacenter moratorium but supports preventing datacenters from opening near people's homes and insists that owners pay for any energy they consume.",
         "sources": [
           {
@@ -178,7 +178,7 @@
     ],
     "topics": [
       {
-        "topic": "misinformation_election_integrity",
+        "topic": "Misinformation and Election Integrity",
         "evidence": "Vocal about concerns of generative AI causing misinformation and deepfakes during election season; sent a formal inquiry calling on Mark Zuckerberg and Meta to provide transparency on safeguards against election interference.",
         "sources": [
           {
@@ -194,7 +194,7 @@
         ]
       },
       {
-        "topic": "consumer_protection",
+        "topic": "Consumer Protection",
         "evidence": "Introduced the CHATBOT Act (H.R. 7985) designed to prohibit AI from providing legal, medical, or licensed information without explicitly clarifying that it is not a licensed professional.",
         "sources": [
           {
@@ -210,8 +210,8 @@
         ]
       },
       {
-        "topic": "energy_infrastructure",
-        "evidence": "Introduced the Affordable Innovation for the Grid Act (H.R. 9339), requiring the Secretary of Energy, FERC, and the Electric Reliability Organization to assess how AI could be deployed to improve the power grid.",
+        "topic": "Energy and Infrastructure",
+        "evidence": "Introduced the Affordable Innovation for the Grid Act (H.R. 9339), which would require the Secretary of Energy, the Federal Energy Regulatory Commission, and the Electric Reliability Organization to assess how AI could be used to improve the power grid and bulk power systems.",
         "sources": [
           {
             "label": "Rep. Mullin: Legislation to Deploy AI for More Efficient Power Grid",
@@ -243,7 +243,7 @@
     ],
     "topics": [
       {
-        "topic": "worker_protections",
+        "topic": "Worker Protections",
         "evidence": "Introduced California Assembly Bill AB-2027 to prohibit employers from using their employees' personal information to train AI models designed to automate or replace jobs.",
         "sources": [
           {
@@ -254,7 +254,7 @@
         ]
       },
       {
-        "topic": "ai_regulation",
+        "topic": "AI Regulation",
         "evidence": "Supported CA SCR 17 reaffirming California's commitment to Biden's Blueprint for an AI Bill of Rights, including data privacy and protections from algorithmic discrimination.",
         "sources": [
           {
@@ -326,7 +326,18 @@
     ],
     "topics": [
       {
-        "topic": "government_ai_use",
+        "topic": "AI Literacy",
+        "evidence": "Supports expanding AI literacy among Californians around the benefits and risks of AI.",
+        "sources": [
+          {
+            "label": "Xavier Becerra Priorities: AI",
+            "url": "https://www.xavierbecerra2026.com/priorities/ai/",
+            "accessed": "2026-09"
+          }
+        ]
+      },
+      {
+        "topic": "Government Use of AI",
         "evidence": "Supports using AI within state government to tackle long-standing problems like homelessness, affordability, climate change, and healthcare while hiring independent auditors. Supports continued state funding of CalCompute to broaden equitable access to AI infrastructure.",
         "sources": [
           {
@@ -337,7 +348,7 @@
         ]
       },
       {
-        "topic": "worker_protections",
+        "topic": "Worker Protections",
         "evidence": "Committed to keeping humans as truck drivers by reversing autonomous trucking rules approved by the California DMV. Ensures civil servants affected by automation can speak out before it occurs. Proposes tracking labor market disruptions and building workforce programs to transition workers into AI economy roles.",
         "sources": [
           {
@@ -353,7 +364,7 @@
         ]
       },
       {
-        "topic": "ai_regulation",
+        "topic": "AI Regulation",
         "evidence": "Asserts California 'hardly has any' AI regulations. Supports enforcing and strengthening AI safety laws, protecting children from harmful AI content, requiring transparency when AI is used for automated decisions affecting livelihood/health/housing, and establishing a national governance framework. Historically abstained from an antitrust investigation into Google.",
         "sources": [
           {
@@ -374,7 +385,7 @@
         ]
       },
       {
-        "topic": "energy_infrastructure",
+        "topic": "Energy and Infrastructure",
         "evidence": "Wants to speed up data center permitting, but requires datacenters to be powered by clean energy and pay for their own energy needs.",
         "sources": [
           {
@@ -418,7 +429,7 @@
     ],
     "topics": [
       {
-        "topic": "ai_regulation",
+        "topic": "AI Regulation",
         "evidence": "Aims to keep California as the global AI capital by enforcing basic accountability while avoiding sweeping, preemptive regulation on evolving technologies. Supports guardrails to protect children, prevent fraud/impersonation, and safeguard intellectual property. Criticized OpenAI and Anthropic leadership for 'doom-laden' predictions.",
         "sources": [
           {
@@ -434,7 +445,7 @@
         ]
       },
       {
-        "topic": "worker_protections",
+        "topic": "Worker Protections",
         "evidence": "Supports banning AI from deciding who gets fired, disciplined, demoted, or deactivated, requiring a named human decision-maker. Supports retraining programs and vocational education for displaced workers.",
         "sources": [
           {
@@ -450,7 +461,7 @@
         ]
       },
       {
-        "topic": "education_classroom_ai",
+        "topic": "Education and Classroom AI",
         "evidence": "Proposes barring Big Tech companies from setting academic standards and writing curriculum in California classrooms. Wants to pause AI adoption in classrooms until 2027 to research appropriate age levels.",
         "sources": [
           {
@@ -461,7 +472,7 @@
         ]
       },
       {
-        "topic": "campaign_use_of_ai",
+        "topic": "Campaign Use of AI",
         "evidence": "Uses AI-generated video and content extensively in campaign advertising.",
         "sources": [
           {
@@ -472,7 +483,7 @@
         ]
       },
       {
-        "topic": "energy_infrastructure",
+        "topic": "Energy and Infrastructure",
         "evidence": "Wants fewer barriers for growth in computing and software, and seeks to expand California energy infrastructure via natural gas and nuclear power to support AI growth.",
         "sources": [
           {
@@ -488,10 +499,10 @@
   "lt-governor-fiona-ma": {
     "candidateId": "lt-governor-fiona-ma",
     "researchStatus": "completed",
-    "summary": "Limited info available. Visited an AI and robotics lab showcase and expressed support for robotics making the lives of law enforcement and firefighters safer; discussed growing California's economy.",
+    "summary": "Limited information available. Visited an AI and robotics lab showcase and expressed support for robotics making the lives of law enforcement and firefighters safer; discussed growing California's economy.",
     "topics": [
       {
-        "topic": "economic_growth_robotics",
+        "topic": "Economic Growth and Robotics",
         "evidence": "Visited an AI and robotics lab showcase at Faraday Future and expressed support for robotics making the lives of first responders (firefighters and police) safer, while noting California's ambition to expand its economy.",
         "sources": [
           {
