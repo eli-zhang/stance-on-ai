@@ -4,14 +4,22 @@
     "name": "Connie Chan",
     "incumbent": false,
     "party": "Democratic",
-    "contestId": "us-rep-ca11"
+    "contestId": "us-rep-ca11",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/02/Official_portrait_of_Connie_Chan%2C_Board_of_Supervisors_Member_District_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "San Francisco board of Supervisors, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "us-rep-ca11-scott-wiener",
     "name": "Scott Wiener",
     "incumbent": false,
     "party": "Democratic",
-    "contestId": "us-rep-ca11"
+    "contestId": "us-rep-ca11",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/14/Member_of_the_California_State_Senate_Scott_Wiener.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "California State Senate, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "us-rep-ca15-charles-hoelter",
@@ -25,14 +33,22 @@
     "name": "Kevin Mullin",
     "incumbent": true,
     "party": "Democratic",
-    "contestId": "us-rep-ca15"
+    "contestId": "us-rep-ca15",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Rep._Kevin_Mullin_official_portrait%2C_118th_Congress_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "U.S. House of Representatives, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "asm-d17-matt-haney",
     "name": "Matt Haney",
     "incumbent": true,
     "party": "Democratic",
-    "contestId": "assembly-d17"
+    "contestId": "assembly-d17",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Matt_Haney%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "California State Assembly, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "asm-d17-manuel-noris-barrera",
@@ -46,7 +62,11 @@
     "name": "Catherine Stefani",
     "incumbent": true,
     "party": "Democratic",
-    "contestId": "assembly-d19"
+    "contestId": "assembly-d19",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Supervisor_Catherine_Stefani_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "CSStaff, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "asm-d19-philip-louis-wing",
@@ -74,7 +94,11 @@
     "name": "Manohar Raju",
     "incumbent": true,
     "party": "Nonpartisan",
-    "contestId": "public-defender"
+    "contestId": "public-defender",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Manohar-Raju-SF-Public-Defender-headshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "San Francisco, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "supervisor-d2-nicholas-berg",
@@ -364,49 +388,77 @@
     "name": "Xavier Becerra",
     "incumbent": false,
     "party": "Democratic",
-    "contestId": "governor"
+    "contestId": "governor",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/HHS_Xavier_Becerra.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "United States Department of Health and Human Services, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "governor-steve-hilton",
     "name": "Steve Hilton",
     "incumbent": false,
     "party": "Republican",
-    "contestId": "governor"
+    "contestId": "governor",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Steve_Hilton_%2854233445987_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "Gage Skidmore, CC BY 2.0 <https://creativecommons.org/licenses/by/2.0>, via Wikimedia Commons"
+    }
   },
   {
     "id": "lt-governor-fiona-ma",
     "name": "Fiona Ma",
     "incumbent": false,
     "party": "Democratic",
-    "contestId": "lt-governor"
+    "contestId": "lt-governor",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/14/Fiona_Ma_official2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "California Treasurer's Office, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "lt-governor-gloria-romero",
     "name": "Gloria Romero",
     "incumbent": false,
     "party": "Republican",
-    "contestId": "lt-governor"
+    "contestId": "lt-governor",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Gloria_Romero%2C_c._2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "State of California, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "sec-of-state-shirley-weber",
     "name": "Shirley N. Weber",
     "incumbent": true,
     "party": "Democratic",
-    "contestId": "secretary-of-state"
+    "contestId": "secretary-of-state",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/Shirley_Weber%2C_California_State_Assembly_%282012%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "California State Assembly, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "sec-of-state-donald-wagner",
     "name": "Donald P. Wagner",
     "incumbent": false,
     "party": "Republican",
-    "contestId": "secretary-of-state"
+    "contestId": "secretary-of-state",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Donald_P_Wagner.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "California State Assembly Republican Caucus, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "controller-malia-cohen",
     "name": "Malia M. Cohen",
     "incumbent": true,
     "party": "Democratic",
-    "contestId": "controller"
+    "contestId": "controller",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/03/Malia_Cohen_State_Controller_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "California Government, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "controller-herb-morgan",
@@ -420,7 +472,11 @@
     "name": "Eleni Kounalakis",
     "incumbent": false,
     "party": "Democratic",
-    "contestId": "treasurer"
+    "contestId": "treasurer",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/Eleni_Kounalakis_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "Scottish Government, CC BY 2.0 <https://creativecommons.org/licenses/by/2.0>, via Wikimedia Commons"
+    }
   },
   {
     "id": "treasurer-jennifer-hawks",
@@ -434,28 +490,44 @@
     "name": "Rob Bonta",
     "incumbent": true,
     "party": "Democratic",
-    "contestId": "attorney-general"
+    "contestId": "attorney-general",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/83/AG_Rob_Bonta_official.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "California Attorney General's office, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "attorney-general-michael-gates",
     "name": "Michael E. Gates",
     "incumbent": false,
     "party": "Republican",
-    "contestId": "attorney-general"
+    "contestId": "attorney-general",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/da/Michael_E._Gates_speaking_at_Union_of_Orthodox_Jewish_Congregations_in_America%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "United States Department of Justice, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "insurance-commissioner-ben-allen",
     "name": "Ben Allen",
     "incumbent": false,
     "party": "Democratic",
-    "contestId": "insurance-commissioner"
+    "contestId": "insurance-commissioner",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Ben_Allen%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "California State Senate, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "insurance-commissioner-jane-kim",
     "name": "Jane Kim",
     "incumbent": false,
     "party": "Democratic",
-    "contestId": "insurance-commissioner"
+    "contestId": "insurance-commissioner",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f1/SupervisorJaneKim.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "Jane Kim, CC BY 2.0 <https://creativecommons.org/licenses/by/2.0>, via Wikimedia Commons"
+    }
   },
   {
     "id": "superintendent-richard-barrera",
@@ -476,7 +548,11 @@
     "name": "Sally J. Lieber",
     "incumbent": true,
     "party": "Democratic",
-    "contestId": "boe-d2"
+    "contestId": "boe-d2",
+    "photo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Lieber.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "attribution": "California State Board of Equalization, Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "boe-d2-john-pimentel",

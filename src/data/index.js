@@ -1,6 +1,6 @@
 import election from './elections/2026-11-03-general.json';
-import candidates from './candidates/index.json';
-import stances from './stances/index.json';
+import candidates from './candidates/candidates.json';
+import stances from './stances/stances.json';
 import region from './region.json';
 
 const candidateMap = Object.fromEntries(candidates.map((c) => [c.id, c]));
