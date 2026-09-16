@@ -17,7 +17,7 @@ const RacesSection = styled.section`
   scroll-margin-top: 5rem;
 `;
 
-const LevelHeading = styled.h2`
+const LevelHeading = styled.h3`
   font-family: 'Newsreader', serif;
   font-size: 1.6rem;
   font-weight: 600;
@@ -70,40 +70,42 @@ export default function GuidePage() {
   return (
     <>
       <Hero />
-      {election.researchStatus === 'partial' && (
-        <Alert variant="info" className="mb-0 rounded-0 text-center" style={{ backgroundColor: '#ac9999', color: '#fff', border: 'none' }}>
-          Research is in progress! We're starting from the top of the ballot and working our way down.
-        </Alert>
-      )}
-      <DistrictFinder district={district} onDistrictChange={selectDistrict} />
-      <SearchBar searchQuery={searchQuery} onSearchChange={setSearchQuery} />
-      <RacesSection id="races">
-        <Container>
-          <SectionTitle number={2}>Review the candidates</SectionTitle>
-          {LEVEL_ORDER.map((level) => {
-            const contests = grouped[level];
-            if (!contests?.length) return null;
-            return (
-              <div key={level}>
-                <LevelHeading>{LEVEL_LABELS[level]}</LevelHeading>
-                {contests.map((contest) => (
-                  <RaceSection
-                    key={contest.id}
-                    contest={contest}
-                    filteredCandidates={contest.filteredCandidates}
-                    onInfo={handleInfo}
-                    highlighted={isSupervisorHighlighted(contest)}
-                  />
-                ))}
-              </div>
-            );
-          })}
-          {filteredContests.length === 0 && (
-            <p className="text-muted">No races match your search or district filter.</p>
-          )}
-        </Container>
-      </RacesSection>
-      <Methodology researchStatus={election.researchStatus} />
+      <main id="main-content">
+        {election.researchStatus === 'partial' && (
+          <Alert variant="info" className="mb-0 rounded-0 text-center" style={{ backgroundColor: '#ac9999', color: '#fff', border: 'none' }}>
+            Research is in progress! We're starting from the top of the ballot and working our way down.
+          </Alert>
+        )}
+        <DistrictFinder district={district} onDistrictChange={selectDistrict} />
+        <SearchBar searchQuery={searchQuery} onSearchChange={setSearchQuery} />
+        <RacesSection id="races">
+          <Container>
+            <SectionTitle number={2}>Review the candidates</SectionTitle>
+            {LEVEL_ORDER.map((level) => {
+              const contests = grouped[level];
+              if (!contests?.length) return null;
+              return (
+                <div key={level}>
+                  <LevelHeading>{LEVEL_LABELS[level]}</LevelHeading>
+                  {contests.map((contest) => (
+                    <RaceSection
+                      key={contest.id}
+                      contest={contest}
+                      filteredCandidates={contest.filteredCandidates}
+                      onInfo={handleInfo}
+                      highlighted={isSupervisorHighlighted(contest)}
+                    />
+                  ))}
+                </div>
+              );
+            })}
+            {filteredContests.length === 0 && (
+              <p className="text-muted">No races match your search or district filter.</p>
+            )}
+          </Container>
+        </RacesSection>
+        <Methodology researchStatus={election.researchStatus} />
+      </main>
       <CandidateModal
         show={modal.show}
         onHide={handleCloseModal}

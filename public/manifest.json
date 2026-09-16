@@ -1,6 +1,7 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "Stance on AI",
+  "name": "Stance on AI: San Francisco 2026 Candidate Overview",
+  "description": "Nonpartisan candidate overview tracking San Francisco candidates' stances on artificial intelligence.",
   "icons": [
     {
       "src": "favicon.ico",
@@ -10,6 +11,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
+  "theme_color": "#1a1a2e",
   "background_color": "#ffffff"
 }

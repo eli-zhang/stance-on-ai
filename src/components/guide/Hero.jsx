@@ -2,7 +2,7 @@ import styled from 'styled-components';
 import { Container } from 'react-bootstrap';
 import { getElection } from '../../data';
 
-const HeroSection = styled.section`
+const HeroSection = styled.header`
   background: rgb(245, 240, 232);
   color: #454545;
   padding: 3.5rem 0 3rem;
