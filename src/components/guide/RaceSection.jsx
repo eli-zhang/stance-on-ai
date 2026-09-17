@@ -17,6 +17,7 @@ const RaceTitle = styled.h3`
 const RaceMeta = styled.p`
   color: #666;
   font-size: 0.875rem;
+  font-family: 'Newsreader', Georgia, serif;
   margin-bottom: 1rem;
 `;
 

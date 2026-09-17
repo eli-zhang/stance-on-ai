@@ -20,6 +20,7 @@ const Item = styled.div`
 
 const ItemText = styled.span`
   flex: 1;
+  font-family: 'Newsreader', Georgia, serif;
 `;
 
 function SentimentIndicator({ sentiment }) {

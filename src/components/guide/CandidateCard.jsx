@@ -18,8 +18,9 @@ const Card = styled.div`
 `;
 
 const Name = styled.h4`
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 700;
   margin: 0;
   color: ${(p) => (p.$disabled ? '#767676' : 'inherit')};
 `;
