@@ -77,7 +77,7 @@ const CandidateMeta = styled.div`
 `;
 
 const PositionSubtitle = styled.div`
-  font-family: Google Sans, sans-serif;
+  font-family: 'Google Sans', sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
