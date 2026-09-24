@@ -8,7 +8,8 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/0/02/Official_portrait_of_Connie_Chan%2C_Board_of_Supervisors_Member_District_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "San Francisco board of Supervisors, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://www.conniechansf.com/working-peoples-plan"
   },
   {
     "id": "us-rep-ca11-scott-wiener",
@@ -19,14 +20,16 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/1/14/Member_of_the_California_State_Senate_Scott_Wiener.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "California State Senate, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://www.scottwiener.com/tech-policy"
   },
   {
     "id": "us-rep-ca15-charles-hoelter",
     "name": "Charles Hoelter",
     "incumbent": false,
     "party": "Republican",
-    "contestId": "us-rep-ca15"
+    "contestId": "us-rep-ca15",
+    "website": "https://www.hoelterforuscongress.com/state-and-national/"
   },
   {
     "id": "us-rep-ca15-kevin-mullin",
@@ -37,7 +40,8 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Rep._Kevin_Mullin_official_portrait%2C_118th_Congress_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "U.S. House of Representatives, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://www.kevinmullinforcongress.com/priorities"
   },
   {
     "id": "asm-d17-matt-haney",
@@ -48,14 +52,16 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Matt_Haney%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "California State Assembly, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://haney.asmdc.org/"
   },
   {
     "id": "asm-d17-manuel-noris-barrera",
     "name": "Manuel Noris-Barrera",
     "incumbent": false,
     "party": "Republican",
-    "contestId": "assembly-d17"
+    "contestId": "assembly-d17",
+    "website": "https://www.manuelnoris.com/platform"
   },
   {
     "id": "asm-d19-catherine-stefani",
@@ -66,28 +72,32 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Supervisor_Catherine_Stefani_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "CSStaff, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://stefani.asmdc.org/"
   },
   {
     "id": "asm-d19-philip-louis-wing",
     "name": "Philip Louis Wing",
     "incumbent": false,
     "party": "Republican",
-    "contestId": "assembly-d19"
+    "contestId": "assembly-d19",
+    "website": "https://philiplouiswing.com/"
   },
   {
     "id": "bart-d8-sara-barz",
     "name": "Sara Barz",
     "incumbent": false,
     "party": null,
-    "contestId": "bart-d8"
+    "contestId": "bart-d8",
+    "website": "https://www.sarabarz.com/"
   },
   {
     "id": "assessor-joaquin-torres",
     "name": "Joaquín Torres",
     "incumbent": true,
     "party": "Nonpartisan",
-    "contestId": "assessor-recorder"
+    "contestId": "assessor-recorder",
+    "website": "https://www.joaquintorressf.com/"
   },
   {
     "id": "pd-manohar-raju",
@@ -119,7 +129,8 @@
     "name": "Monthanus Ratanapakdee",
     "incumbent": false,
     "party": null,
-    "contestId": "supervisor-d2"
+    "contestId": "supervisor-d2",
+    "website": "https://www.ratanapakdeesf.org/priorities"
   },
   {
     "id": "supervisor-d2-stephen-sherrill",
@@ -127,21 +138,24 @@
     "incumbent": true,
     "party": "Democratic",
     "contestId": "supervisor-d2",
-    "ballotDesignation": "Incumbent Supervisor"
+    "ballotDesignation": "Incumbent Supervisor",
+    "website": "https://www.votestephensherrill.com/"
   },
   {
     "id": "supervisor-d4-albert-chow",
     "name": "Albert Chow",
     "incumbent": false,
     "party": null,
-    "contestId": "supervisor-d4"
+    "contestId": "supervisor-d4",
+    "website": "https://www.albertchowsf.com/"
   },
   {
     "id": "supervisor-d4-jeremy-julian-greco",
     "name": "Jeremy Julian Greco",
     "incumbent": false,
     "party": null,
-    "contestId": "supervisor-d4"
+    "contestId": "supervisor-d4",
+    "website": "https://jeremygreco2026.com/"
   },
   {
     "id": "supervisor-d4-alan-wong",
@@ -149,14 +163,16 @@
     "incumbent": true,
     "party": "Democratic",
     "contestId": "supervisor-d4",
-    "ballotDesignation": "Incumbent Supervisor"
+    "ballotDesignation": "Incumbent Supervisor",
+    "website": "https://alanwong.com/meet-alan/"
   },
   {
     "id": "supervisor-d6-alex-behrend",
     "name": "Alex Behrend",
     "incumbent": false,
     "party": "Democratic",
-    "contestId": "supervisor-d6"
+    "contestId": "supervisor-d6",
+    "website": "https://alexforalld6.com/meet-alex"
   },
   {
     "id": "supervisor-d6-matt-dorsey",
@@ -171,56 +187,64 @@
     "name": "Gary McCoy",
     "incumbent": false,
     "party": "Republican",
-    "contestId": "supervisor-d8"
+    "contestId": "supervisor-d8",
+    "website": "https://www.garymccoysf.com/"
   },
   {
     "id": "supervisor-d8-michael-t-nguyen",
     "name": "Michael T. Nguyen",
     "incumbent": false,
     "party": null,
-    "contestId": "supervisor-d8"
+    "contestId": "supervisor-d8",
+    "website": "https://www.michaelnguyen4sf.com/michael-the-organizer"
   },
   {
     "id": "supervisor-d8-darshini-patel",
     "name": "Darshini Patel",
     "incumbent": false,
     "party": null,
-    "contestId": "supervisor-d8"
+    "contestId": "supervisor-d8",
+    "website": "https://votedarshini.com/"
   },
   {
     "id": "supervisor-d8-emanuel-manny-yekutiel",
     "name": "Emanuel \"Manny\" Yekutiel",
     "incumbent": false,
     "party": null,
-    "contestId": "supervisor-d8"
+    "contestId": "supervisor-d8",
+    "website": "https://www.mannyforsf.com/"
   },
   {
     "id": "supervisor-d10-pearci-pj-bastiany-iii",
     "name": "Pearci \"PJ\" Bastiany III",
     "incumbent": false,
     "party": null,
-    "contestId": "supervisor-d10"
+    "contestId": "supervisor-d10",
+    "website": "https://www.facebook.com/Pearci-PJ-Bastiany-III-for-SF-District-10-Board-of-Supervisor-2026-61581077387804/"
   },
   {
     "id": "supervisor-d10-dionjay-dj-brookter",
     "name": "Dionjay (DJ) Brookter",
     "incumbent": false,
     "party": null,
-    "contestId": "supervisor-d10"
+    "contestId": "supervisor-d10",
+    "website": "https://www.dj4d10.com/"
   },
   {
     "id": "supervisor-d10-deandra-bryant",
     "name": "Deandra Bryant",
     "incumbent": false,
     "party": null,
-    "contestId": "supervisor-d10"
+    "contestId": "supervisor-d10",
+    "website": "https://www.facebook.com/deandra.r.jones/"
   },
   {
     "id": "supervisor-d10-theo-ellington",
     "name": "Theo Ellington",
     "incumbent": false,
     "party": null,
-    "contestId": "supervisor-d10"
+    "contestId": "supervisor-d10",
+    "website": "https://www.theoellington.com/"
   },
   {
     "id": "supervisor-d10-jr-eppler",
@@ -262,7 +286,8 @@
     "name": "Shawn M. Richard",
     "incumbent": false,
     "party": null,
-    "contestId": "supervisor-d10"
+    "contestId": "supervisor-d10",
+    "website": "https://www.shawnmrichard4d10.com/"
   },
   {
     "id": "boe-autumn-brown-garibay",
@@ -392,7 +417,8 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/HHS_Xavier_Becerra.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "United States Department of Health and Human Services, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://www.xavierbecerra2026.com/priorities/ai/"
   },
   {
     "id": "governor-steve-hilton",
@@ -403,7 +429,8 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Steve_Hilton_%2854233445987_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "Gage Skidmore, CC BY 2.0 <https://creativecommons.org/licenses/by/2.0>, via Wikimedia Commons"
-    }
+    },
+    "website": "https://stevehiltonforgovernor.com/policies/keep-california-the-ai-capital-of-the-world"
   },
   {
     "id": "lt-governor-fiona-ma",
@@ -414,7 +441,8 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/1/14/Fiona_Ma_official2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "California Treasurer's Office, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://fionama.com/"
   },
   {
     "id": "lt-governor-gloria-romero",
@@ -425,7 +453,8 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Gloria_Romero%2C_c._2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "State of California, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://www.gloriaromero4ltgov.com/"
   },
   {
     "id": "sec-of-state-shirley-weber",
@@ -436,7 +465,8 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/Shirley_Weber%2C_California_State_Assembly_%282012%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "California State Assembly, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://drshirleyweber.com/priorities/"
   },
   {
     "id": "sec-of-state-donald-wagner",
@@ -447,7 +477,8 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Donald_P_Wagner.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "California State Assembly Republican Caucus, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://wagnerforcalifornia.com/"
   },
   {
     "id": "controller-malia-cohen",
@@ -458,14 +489,16 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/0/03/Malia_Cohen_State_Controller_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "California Government, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://www.maliacohenforca.com/"
   },
   {
     "id": "controller-herb-morgan",
     "name": "Herb W Morgan",
     "incumbent": false,
     "party": "Republican",
-    "contestId": "controller"
+    "contestId": "controller",
+    "website": "https://www.herbmorgan.com/"
   },
   {
     "id": "treasurer-eleni-kounalakis",
@@ -476,14 +509,16 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/Eleni_Kounalakis_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "Scottish Government, CC BY 2.0 <https://creativecommons.org/licenses/by/2.0>, via Wikimedia Commons"
-    }
+    },
+    "website": "https://eleniforca.com/"
   },
   {
     "id": "treasurer-jennifer-hawks",
     "name": "Jennifer Hawks",
     "incumbent": false,
     "party": "Republican",
-    "contestId": "treasurer"
+    "contestId": "treasurer",
+    "website": "https://hawksforus.com/"
   },
   {
     "id": "attorney-general-rob-bonta",
@@ -494,7 +529,8 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/8/83/AG_Rob_Bonta_official.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "California Attorney General's office, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://robbonta.com/"
   },
   {
     "id": "attorney-general-michael-gates",
@@ -505,7 +541,8 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/d/da/Michael_E._Gates_speaking_at_Union_of_Orthodox_Jewish_Congregations_in_America%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "United States Department of Justice, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://www.gates4ag.com/about"
   },
   {
     "id": "insurance-commissioner-ben-allen",
@@ -516,7 +553,8 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Ben_Allen%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "California State Senate, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://www.benallenca.com/"
   },
   {
     "id": "insurance-commissioner-jane-kim",
@@ -527,21 +565,24 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/f/f1/SupervisorJaneKim.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "Jane Kim, CC BY 2.0 <https://creativecommons.org/licenses/by/2.0>, via Wikimedia Commons"
-    }
+    },
+    "website": "https://www.janekim.org/"
   },
   {
     "id": "superintendent-richard-barrera",
     "name": "Richard Barrera",
     "incumbent": false,
     "party": "Non-Partisan",
-    "contestId": "superintendent"
+    "contestId": "superintendent",
+    "website": "https://www.barreraforedu.com/priorities"
   },
   {
     "id": "superintendent-sonja-shaw",
     "name": "Sonja Shaw",
     "incumbent": false,
     "party": "Non-Partisan",
-    "contestId": "superintendent"
+    "contestId": "superintendent",
+    "website": "https://shawforca.com/"
   },
   {
     "id": "boe-d2-sally-lieber",
@@ -552,14 +593,16 @@
     "photo": {
       "source": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Lieber.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "attribution": "California State Board of Equalization, Public domain, via Wikimedia Commons"
-    }
+    },
+    "website": "https://sallylieber.org/about"
   },
   {
     "id": "boe-d2-john-pimentel",
     "name": "John Pimentel",
     "incumbent": false,
     "party": "Democratic",
-    "contestId": "boe-d2"
+    "contestId": "boe-d2",
+    "website": "https://johnpimentel.com/"
   },
   {
     "id": "court-of-appeal-kelli-evans",
