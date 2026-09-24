@@ -1,549 +1,4992 @@
 {
   "us-rep-ca11-connie-chan": {
     "candidateId": "us-rep-ca11-connie-chan",
-    "researchStatus": "completed",
-    "summary": [
-      {
-        "sentiment": "positive",
-        "text": "Committed to protecting workers/unions from discipline/replacement by AI companies; ensuring human oversight in transportation, finance, and healthcare; and getting AI companies to pay the full cost of energy and infrastructure of data centers."
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Direct federal funding to AI safety research at federal energy labs"
+          }
+        ],
+        "sources": [
+          "https://www.conniechansf.com/working-peoples-plan"
+        ]
       },
-      {
-        "sentiment": "positive",
-        "text": "Proposals include immediate moratorium on data centers that increase utilities or jeopardize the environment; requiring pairing of AI infrastructure with clean energy development; protections of human intellectual property; supporting federal funding of AI safety research; mandating privacy protection."
+      "Economic displacement": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Protect workers/unions from discipline/replacement by AI companies; ensure human oversight in transportation, finance, and healthcare"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Willing to cosponsor multiple bills curbing AI such as requiring reporting of AI-related layoffs, and regulating AI that contributes to violations of federal law"
+          }
+        ],
+        "sources": [
+          "https://www.facebook.com/conniechansanfrancisco/videos/lets-talk-about-ai/1545182220679812/",
+          "https://www.conniechansf.com/working-peoples-plan"
+        ]
       },
-      {
-        "sentiment": "positive",
-        "text": "Willing to cosponsor multiple bills curbing AI—e.g., requiring reporting of AI-related layoffs, and regulating AI that contributes to federal law violations."
+      "Economic growth and datacenters": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Get AI companies to pay the full cost of energy and infrastructure of data centers."
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Require large-scale AI infrastructure to be paired with clean energy development"
+          }
+        ],
+        "sources": [
+          "https://www.facebook.com/conniechansanfrancisco/videos/lets-talk-about-ai/1545182220679812/",
+          "https://www.conniechansf.com/working-peoples-plan"
+        ]
+      },
+      "Generative AI and intellectual property": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Protect intellectual property of workers and creatives and ensure they are fairly compensated"
+          }
+        ],
+        "sources": [
+          "https://www.conniechansf.com/working-peoples-plan"
+        ]
+      },
+      "Education": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Mandate privacy protection for workers/consumers, including underage youth."
+          }
+        ],
+        "sources": [
+          "https://www.conniechansf.com/working-peoples-plan"
+        ]
       }
-    ],
-    "topics": [
-      {
-        "topic": "Worker Protections",
-        "evidence": "Committed to make sure workers and unions have a seat at the table before AI companies can discipline or replace them, protecting intellectual property of workers and creatives, and cosponsoring the No Robot Bosses Act (H.R. 6371) and AI-Related Job Impacts Clarity Act (H.R. 9352).",
-        "sources": [
-          {
-            "label": "Connie Chan: Working People's Plan",
-            "url": "https://www.conniechansf.com/working-peoples-plan",
-            "accessed": "2026-09"
-          },
-          {
-            "label": "Facebook Video: Let's Talk About AI",
-            "url": "https://www.facebook.com/conniechansanfrancisco/videos/lets-talk-about-ai/1545182220679812/",
-            "accessed": "2026-09"
-          }
-        ]
-      },
-      {
-        "topic": "AI Regulation",
-        "evidence": "Advocates for federal guardrails to prevent automating healthcare, transportation, law, finance, and social services without proper safety reviews and human oversight. Pledges to prioritize antitrust enforcement, mandate privacy protection for workers and youth, direct federal funding to AI safety research at energy labs, and cosponsor the Sectoral AI Governance Act (H.R. 9125).",
-        "sources": [
-          {
-            "label": "Connie Chan: Working People's Plan",
-            "url": "https://www.conniechansf.com/working-peoples-plan",
-            "accessed": "2026-09"
-          },
-          {
-            "label": "Facebook Video: Let's Talk About AI",
-            "url": "https://www.facebook.com/conniechansanfrancisco/videos/lets-talk-about-ai/1545182220679812/",
-            "accessed": "2026-09"
-          }
-        ]
-      },
-      {
-        "topic": "Energy and Infrastructure",
-        "evidence": "Calls for an immediate moratorium on data centers that increase utility costs or jeopardize the environment (cosponsoring H.R. 9442), getting AI companies to pay the full cost of energy and infrastructure, and requiring large-scale AI infrastructure to be paired with clean energy.",
-        "sources": [
-          {
-            "label": "Connie Chan: Working People's Plan",
-            "url": "https://www.conniechansf.com/working-peoples-plan",
-            "accessed": "2026-09"
-          },
-          {
-            "label": "Facebook Video: Let's Talk About AI",
-            "url": "https://www.facebook.com/conniechansanfrancisco/videos/lets-talk-about-ai/1545182220679812/",
-            "accessed": "2026-09"
-          }
-        ]
-      }
-    ],
+    },
     "lastResearched": "2026-09"
   },
   "us-rep-ca11-scott-wiener": {
     "candidateId": "us-rep-ca11-scott-wiener",
-    "researchStatus": "completed",
-    "summary": [
-      {
-        "sentiment": "negative",
-        "text": "Wiener campaign created an AI chatbot mocking opponent Connie Chan."
-      },
-      {
-        "sentiment": "neutral",
-        "text": "Funded for $500,000 by Public First, a PAC backed by Anthropic."
-      },
-      {
-        "sentiment": "positive",
-        "text": "Authored SB 1047 (failed bill), requiring AI companies to publish and follow safety protocols, have a \"killswitch,\" hire third-party auditors, and protect whistleblowers."
-      },
-      {
-        "sentiment": "positive",
-        "text": "Passed SB 53 (limited scope compared to SB 1047), protecting whistleblowers, broadening access to AI resources, and requiring AI companies to publish frameworks related to upholding (inter)national standards and best practices."
-      }
+    "noAiStanceFound": false,
+    "tags": [
+      "Introduced Legislation",
+      "Passed Legislation",
+      "Controversy"
     ],
-    "topics": [
-      {
-        "topic": "AI Regulation",
-        "evidence": "Authored SB 1047 requiring AI companies to publish and follow safety protocols, provide killswitches, hire third-party auditors, and protect whistleblowers for models exceeding $100M in training costs and 10^26 FLOPs (vetoed by Governor Newsom). Authored and passed SB 53 (Transparency in Frontier Artificial Intelligence Act) establishing CalCompute and requiring frontier AI companies to publish risk frameworks.",
-        "sources": [
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "REGULATE",
+        "items": [
           {
-            "label": "Governor Newsom Signs SB 53",
-            "url": "https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/",
-            "accessed": "2026-09"
+            "type": "action_taken",
+            "stance": "REGULATE",
+            "details": "Authored and passed SB 53 (Transparency in Frontier Artificial Intelligence Act), legislation that required frontier AI companies to publish internal safety frameworks and report critical safety incidents. It also added protections for whistleblowers and founded CalCompute, public computing infrastructure to broaden access to AI resources."
           },
           {
-            "label": "SFGate: Newsom signs bill on tech giants",
-            "url": "https://www.sfgate.com/tech/article/newsom-signs-bill-tech-giants-21074013.php",
-            "accessed": "2026-09"
+            "type": "action_taken",
+            "stance": "REGULATE",
+            "details": "Authored SB 1047, a bill that passed the Senate and Assembly but was vetoed by the Governor. Proposed that AI companies would be required to publish and follow safety protocols and have a \"killswitch,\" would hire 3rd party auditors, and whistleblowers would be protected. This applied only to companies whose models cost more than $100 million to train and were trained using a quantity of computing power greater than 10^26 integer or floating-point operations."
           },
           {
-            "label": "Gibson Dunn: Takeaways from California's SB 1047",
-            "url": "https://www.gibsondunn.com/regulating-the-future-eight-key-takeaways-from-californias-sb-1047-vetoed-by-governor-newsom/",
-            "accessed": "2026-09"
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Create a federal regulatory body to oversee AI safety"
           },
           {
-            "label": "Mission Local: California AI safety law SB 53 and OpenAI hack",
-            "url": "https://missionlocal.org/2026/09/california-ai-safety-law-sb-53-openai-hack-wiener-newsom/",
-            "accessed": "2026-09"
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Restore and expand federal funding for AI safety and alignment research"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Pass federal AI transparency laws to disclose critical incidents and be transparent about model risks"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Require third party enforcement of minimum safety standards; labs get fined for not following them"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Protect AI whistleblowers"
           }
+        ],
+        "sources": [
+          "https://www.scottwiener.com/tech-policy",
+          "https://www.sfgate.com/tech/article/newsom-signs-bill-tech-giants-21074013.php",
+          "https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/",
+          "https://missionlocal.org/2026/09/california-ai-safety-law-sb-53-openai-hack-wiener-newsom/"
         ]
       },
-      {
-        "topic": "Campaign Finance and Industry Ties",
-        "evidence": "Funded for $500,000 by Public First, a PAC backed by Anthropic. SB 1047 was supported by Anthropic and Elon Musk, but opposed by OpenAI.",
-        "sources": [
+      "Economic displacement": {
+        "stance": "REGULATE",
+        "items": [
           {
-            "label": "SFGate: Scott Wiener received $500,000 from Anthropic-backed PAC",
-            "url": "https://www.sfgate.com/politics/article/scott-wiener-anthropic-billboard-22372638.php",
-            "accessed": "2026-09"
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Expand unemployment benefits to address rising job displacement"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Tax both AI labs and companies using AI"
           }
+        ],
+        "sources": [
+          "https://www.scottwiener.com/tech-policy"
         ]
       },
-      {
-        "topic": "Campaign Use of AI",
-        "evidence": "Wiener campaign created an AI chatbot website mocking opponent Connie Chan.",
-        "sources": [
+      "Economic growth and datacenters": {
+        "stance": "MIXED",
+        "items": [
           {
-            "label": "SF Chronicle: AI in CA-11 race",
-            "url": "https://www.sfchronicle.com/politics/article/ai-regulation-pelosi-wiener-chan-22401979.php",
-            "accessed": "2026-09"
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Ensure that electricity and water costs never go up for ratepayers due to datacenters"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "New fees on datacenters to fund expanding the grid with clean energy and lowering energy costs for ratepayers"
+          },
+          {
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "Expedite approvals of datacenters powered by clean energy; use recycled water"
+          },
+          {
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "Opposes datacenter moratorium but supports preventing datacenters from opening near people's homes"
           }
+        ],
+        "sources": [
+          "https://www.scottwiener.com/tech-policy",
+          "https://www.sfchronicle.com/politics/article/ai-regulation-pelosi-wiener-chan-22401979.php"
         ]
       },
-      {
-        "topic": "Energy and Infrastructure",
-        "evidence": "Opposes a datacenter moratorium but supports preventing datacenters from opening near people's homes and insists that owners pay for any energy they consume.",
-        "sources": [
+      "Generative AI and intellectual property": {
+        "stance": "MIXED",
+        "items": [
           {
-            "label": "SF Chronicle: AI regulation in CA-11 race",
-            "url": "https://www.sfchronicle.com/politics/article/ai-regulation-pelosi-wiener-chan-22401979.php",
-            "accessed": "2026-09"
+            "type": "action_taken",
+            "stance": "ADOPT",
+            "details": "Wiener campaign created an AI chatbot mocking opponent Connie Chan"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Implement tighter federal restrictions and penalties for usage of deepfakes for disinformation"
           }
+        ],
+        "sources": [
+          "https://www.scottwiener.com/tech-policy",
+          "https://www.sfgate.com/politics/article/scott-wiener-anthropic-billboard-22372638.php"
+        ]
+      },
+      "Education": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Pass federal law to ban infinite scrolling, algorithmic push notifications, auto-play, etc. targeted at minors."
+          }
+        ],
+        "sources": [
+          "https://www.scottwiener.com/tech-policy"
         ]
       }
-    ],
+    },
     "lastResearched": "2026-09"
   },
   "us-rep-ca15-charles-hoelter": {
     "candidateId": "us-rep-ca15-charles-hoelter",
-    "researchStatus": "completed",
-    "summary": "None available. No stance on AI from campaign website. Supports broad pillars of \"Accountability & Transparency\" and \"Economic Opportunity for Every Citizen\".",
-    "topics": [],
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
     "lastResearched": "2026-09"
   },
   "us-rep-ca15-kevin-mullin": {
     "candidateId": "us-rep-ca15-kevin-mullin",
-    "researchStatus": "completed",
-    "summary": [
-      {
-        "sentiment": "positive",
-        "text": "Vocal about concerns of generative AI creating election-related misinformation; called for transparency from Mark Zuckerberg and Meta."
-      },
-      {
-        "sentiment": "positive",
-        "text": "Introduced CHATBOT Act bill (still unpassed) to prevent AI from providing medical/legal advice without disclosing that it is unlicensed."
-      },
-      {
-        "sentiment": "neutral",
-        "text": "Introduced Affordable Innovation for the Grid Act, which proposes that AI be used to improve the power grid."
-      }
+    "noAiStanceFound": false,
+    "tags": [
+      "Introduced Legislation"
     ],
-    "topics": [
-      {
-        "topic": "Misinformation and Election Integrity",
-        "evidence": "Vocal about concerns of generative AI causing misinformation and deepfakes during election season; sent a formal inquiry calling on Mark Zuckerberg and Meta to provide transparency on safeguards against election interference.",
-        "sources": [
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "REGULATE",
+        "items": [
           {
-            "label": "Rep. Mullin: Lawmakers Raise Concerns Around Deepfakes",
-            "url": "https://kevinmullin.house.gov/2026/08/17/lawmakers-raise-concerns-around-social-media-deepfakes-metas-rollback-of-election-safeguards/",
-            "accessed": "2026-09"
-          },
-          {
-            "label": "Meta Election Integrity Letter (PDF)",
-            "url": "https://kevinmullin.house.gov/wp-content/uploads/2026/08/Meta-Election-Integrity-Letter-8.17.26.pdf",
-            "accessed": "2026-09"
+            "type": "action_taken",
+            "stance": "REGULATE",
+            "details": "Introduced the CHATBOT Act (H.R. 7985), a currently unpassed bill designed to prohibit AI from providing legal/medical/licensed information without explicitly clarifying that it is not a licensed professional."
           }
+        ],
+        "sources": [
+          "https://kevinmullin.house.gov/2026/03/19/lawmakers-introduce-bill-to-stop-ai-chatbots-from-impersonating-doctors-lawyers-licensed-professionals/",
+          "https://www.congress.gov/bill/119th-congress/house-bill/7985/all-actions"
         ]
       },
-      {
-        "topic": "Consumer Protection",
-        "evidence": "Introduced the CHATBOT Act (H.R. 7985) designed to prohibit AI from providing legal, medical, or licensed information without explicitly clarifying that it is not a licensed professional.",
-        "sources": [
+      "Economic growth and datacenters": {
+        "stance": "MIXED",
+        "items": [
           {
-            "label": "Rep. Mullin: Bill to Stop AI Chatbots from Impersonating Licensed Professionals",
-            "url": "https://kevinmullin.house.gov/2026/03/19/lawmakers-introduce-bill-to-stop-ai-chatbots-from-impersonating-doctors-lawyers-licensed-professionals/",
-            "accessed": "2026-09"
-          },
-          {
-            "label": "H.R.7985 - CHATBOT Act",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/7985/all-actions",
-            "accessed": "2026-09"
+            "type": "action_taken",
+            "stance": "MIXED",
+            "details": "Introduced Affordable Innovation for the Grid Act, which would require the Secretary of Energy (and some other parties) to assess how AI could be used to improve the power grid and bulk power systems."
           }
+        ],
+        "sources": [
+          "https://kevinmullin.house.gov/2026/06/18/lawmakers-introduce-legislation-to-deploy-ai-for-more-efficient-power-grid/",
+          "https://www.congress.gov/bill/119th-congress/house-bill/9339/text"
         ]
       },
-      {
-        "topic": "Energy and Infrastructure",
-        "evidence": "Introduced the Affordable Innovation for the Grid Act (H.R. 9339), which would require the Secretary of Energy, the Federal Energy Regulatory Commission, and the Electric Reliability Organization to assess how AI could be used to improve the power grid and bulk power systems.",
-        "sources": [
+      "Generative AI and intellectual property": {
+        "stance": "REGULATE",
+        "items": [
           {
-            "label": "Rep. Mullin: Legislation to Deploy AI for More Efficient Power Grid",
-            "url": "https://kevinmullin.house.gov/2026/06/18/lawmakers-introduce-legislation-to-deploy-ai-for-more-efficient-power-grid/",
-            "accessed": "2026-09"
-          },
-          {
-            "label": "H.R.9339 - Affordable Innovation for the Grid Act",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/9339/text",
-            "accessed": "2026-09"
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Vocal about concerns with genAI causing misinformation during election season. Called for Mark Zuckerberg / Meta to provide more transparency on how they will protect users from AI generated misinformation and election interference. Wary of generative AI's ability to create deepfakes and spread misinformation."
           }
+        ],
+        "sources": [
+          "https://kevinmullin.house.gov/wp-content/uploads/2026/08/Meta-Election-Integrity-Letter-8.17.26.pdf",
+          "https://kevinmullin.house.gov/2026/08/17/lawmakers-raise-concerns-around-social-media-deepfakes-metas-rollback-of-election-safeguards/"
         ]
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
       }
-    ],
+    },
     "lastResearched": "2026-09"
   },
   "asm-d17-matt-haney": {
     "candidateId": "asm-d17-matt-haney",
-    "researchStatus": "completed",
-    "summary": [
-      {
-        "sentiment": "positive",
-        "text": "Introduced bill AB-2027 (still unpassed) to prohibit employers from using employees' personal info to train AI to automate/replace jobs."
-      },
-      {
-        "sentiment": "positive",
-        "text": "Supported CA SCR17 (bill passed), reaffirming of California's commitment to Biden's \"Blueprint for an AI Bill of Rights,\" which includes data privacy and freedom from algorithmic discrimination."
-      }
+    "noAiStanceFound": false,
+    "tags": [
+      "Introduced Legislation",
+      "Passed Legislation"
     ],
-    "topics": [
-      {
-        "topic": "Worker Protections",
-        "evidence": "Introduced California Assembly Bill AB-2027 to prohibit employers from using their employees' personal information to train AI models designed to automate or replace jobs.",
-        "sources": [
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "REGULATE",
+        "items": [
           {
-            "label": "California Legislative Information: AB-2027",
-            "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2027",
-            "accessed": "2026-09"
+            "type": "action_taken",
+            "stance": "REGULATE",
+            "details": "Supported CA SCR17, a reaffirming of California's commitment to Biden's \"Blueprint for an AI Bill of Rights\" (bill passed). The blueprint details several fundamental principles including protection from safe/ineffective systems, data privacy, freedom from algorithmic discrimination, etc."
           }
+        ],
+        "sources": [
+          "https://legiscan.com/CA/text/SCR17/id/2670350"
         ]
       },
-      {
-        "topic": "AI Regulation",
-        "evidence": "Supported CA SCR 17 reaffirming California's commitment to Biden's Blueprint for an AI Bill of Rights, including data privacy and protections from algorithmic discrimination.",
-        "sources": [
+      "Economic displacement": {
+        "stance": "REGULATE",
+        "items": [
           {
-            "label": "LegiScan: California SCR17",
-            "url": "https://legiscan.com/CA/text/SCR17/id/2670350",
-            "accessed": "2026-09"
+            "type": "action_taken",
+            "stance": "REGULATE",
+            "details": "Introduced AB-2027, a currently unpassed bill to prohibit employers from using their employees' personal information to train AI to automate or replace someone's job."
           }
+        ],
+        "sources": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2027"
         ]
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
       }
-    ],
+    },
     "lastResearched": "2026-09"
   },
   "asm-d17-manuel-noris-barrera": {
     "candidateId": "asm-d17-manuel-noris-barrera",
-    "researchStatus": "completed",
-    "summary": "None available. No stance on AI from campaign website. Noris-Barrera is a real estate businessman.",
-    "topics": [],
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
     "lastResearched": "2026-09"
   },
   "asm-d19-catherine-stefani": {
     "candidateId": "asm-d19-catherine-stefani",
-    "researchStatus": "completed",
-    "summary": "None available. No stance on AI from campaign website.",
-    "topics": [],
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
     "lastResearched": "2026-09"
   },
   "asm-d19-philip-louis-wing": {
     "candidateId": "asm-d19-philip-louis-wing",
-    "researchStatus": "completed",
-    "summary": "None available. No stance on AI from campaign website.",
-    "topics": [],
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
     "lastResearched": "2026-09"
   },
   "bart-d8-sara-barz": {
     "candidateId": "bart-d8-sara-barz",
-    "researchStatus": "completed",
-    "summary": "None available. No stance on AI from campaign website.",
-    "topics": [],
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
     "lastResearched": "2026-09"
   },
   "governor-xavier-becerra": {
     "candidateId": "governor-xavier-becerra",
-    "researchStatus": "completed",
-    "summary": [
-      {
-        "sentiment": "negative",
-        "text": "Historically abstained from an anti-trust investigation into Google."
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Enforce and strengthen AI safety laws"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Build a bipartisan national framework for AI governance"
+          }
+        ],
+        "sources": [
+          "https://www.xavierbecerra2026.com/priorities/ai/"
+        ]
       },
-      {
-        "sentiment": "neutral",
-        "text": "Supports using AI within state government to tackle problems like homelessness and climate change with independent auditors; supports continued funding of CalCompute (broad and equitable access to AI)."
+      "Economic displacement": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "action_taken",
+            "stance": "ADOPT",
+            "details": "Previously abstained from an anti-trust investigation into Google"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Ensure civil servants affected by automation can speak out before it occurs"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Track and intervene when AI disrupts the labor market (wages, employment, etc.)"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Build stackable workforce programs that help people find new roles in the AI economy"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Require transparency for how AI is being used for automated decision-making when it significantly affects a person’s livelihood, health, or housing"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Keep humans as truck drivers by reversing autonomous trucking rules approved by the California DMV"
+          },
+          {
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "Use AI within state government to tackle problems like homelessness and climate change with independent auditors"
+          },
+          {
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "Continue to fund CalCompute (broad and equitable access to AI)."
+          }
+        ],
+        "sources": [
+          "https://www.xavierbecerra2026.com/priorities/ai/",
+          "https://www.politico.com/news/2026/05/04/xavier-becerra-unveils-his-ai-vision-for-california-00904298",
+          "https://archive.is/qo9iF"
+        ]
       },
-      {
-        "sentiment": "neutral",
-        "text": "Supports workforce programs that help people find new roles in the AI economy."
+      "Economic growth and datacenters": {
+        "stance": "ADOPT",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "Speed up data center permitting programs as long as they are powered by clean energy and cover the cost of their own energy needs"
+          }
+        ],
+        "sources": [
+          "https://www.xavierbecerra2026.com/priorities/ai/"
+        ]
       },
-      {
-        "sentiment": "negative_positive",
-        "text": "Wants to speed up data center permitting, but requires data centers pay for their own energy."
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
       },
-      {
-        "sentiment": "positive",
-        "text": "Committed to keeping humans as truck drivers by reversing autonomous trucking rules approved by the California DMV, and allowing civil servants to speak up against automation."
-      },
-      {
-        "sentiment": "positive",
-        "text": "Supports AI safety laws; protecting children from harmful AI content; requiring transparency when AI is used for important decision-making; tracking and intervening when AI disrupts the labor market; and building a national framework for AI governance."
+      "Education": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "positive",
+            "stance": "REGULATE",
+            "details": "Expand AI literacy among Californians around benefits and risks"
+          },
+          {
+            "type": "positive",
+            "stance": "REGULATE",
+            "details": "Protect children from harmful AI content and tools"
+          }
+        ],
+        "sources": [
+          "https://www.xavierbecerra2026.com/priorities/ai/"
+        ]
       }
-    ],
-    "topics": [
-      {
-        "topic": "AI Literacy",
-        "evidence": "Supports expanding AI literacy among Californians around the benefits and risks of AI.",
-        "sources": [
-          {
-            "label": "Xavier Becerra Priorities: AI",
-            "url": "https://www.xavierbecerra2026.com/priorities/ai/",
-            "accessed": "2026-09"
-          }
-        ]
-      },
-      {
-        "topic": "Government Use of AI",
-        "evidence": "Supports using AI within state government to tackle long-standing problems like homelessness, affordability, climate change, and healthcare while hiring independent auditors. Supports continued state funding of CalCompute to broaden equitable access to AI infrastructure.",
-        "sources": [
-          {
-            "label": "Xavier Becerra Priorities: AI",
-            "url": "https://www.xavierbecerra2026.com/priorities/ai/",
-            "accessed": "2026-09"
-          }
-        ]
-      },
-      {
-        "topic": "Worker Protections",
-        "evidence": "Committed to keeping humans as truck drivers by reversing autonomous trucking rules approved by the California DMV. Ensures civil servants affected by automation can speak out before it occurs. Proposes tracking labor market disruptions and building workforce programs to transition workers into AI economy roles.",
-        "sources": [
-          {
-            "label": "Politico: Xavier Becerra unveils his AI vision for California",
-            "url": "https://www.politico.com/news/2026/05/04/xavier-becerra-unveils-his-ai-vision-for-california-00904298",
-            "accessed": "2026-09"
-          },
-          {
-            "label": "Xavier Becerra Priorities: AI",
-            "url": "https://www.xavierbecerra2026.com/priorities/ai/",
-            "accessed": "2026-09"
-          }
-        ]
-      },
-      {
-        "topic": "AI Regulation",
-        "evidence": "Asserts California 'hardly has any' AI regulations. Supports enforcing and strengthening AI safety laws, protecting children from harmful AI content, requiring transparency when AI is used for automated decisions affecting livelihood/health/housing, and establishing a national governance framework. Historically abstained from an antitrust investigation into Google.",
-        "sources": [
-          {
-            "label": "Politico: 'We hardly have any' AI regulations in California",
-            "url": "https://www.politico.com/news/2026/08/11/xavier-becerra-ai-regulations-california-01034834",
-            "accessed": "2026-09"
-          },
-          {
-            "label": "Politico: Xavier Becerra unveils his AI vision for California",
-            "url": "https://www.politico.com/news/2026/05/04/xavier-becerra-unveils-his-ai-vision-for-california-00904298",
-            "accessed": "2026-09"
-          },
-          {
-            "label": "Xavier Becerra Priorities: AI",
-            "url": "https://www.xavierbecerra2026.com/priorities/ai/",
-            "accessed": "2026-09"
-          }
-        ]
-      },
-      {
-        "topic": "Energy and Infrastructure",
-        "evidence": "Wants to speed up data center permitting, but requires datacenters to be powered by clean energy and pay for their own energy needs.",
-        "sources": [
-          {
-            "label": "Xavier Becerra Priorities: AI",
-            "url": "https://www.xavierbecerra2026.com/priorities/ai/",
-            "accessed": "2026-09"
-          }
-        ]
-      }
-    ],
+    },
     "lastResearched": "2026-09"
   },
   "governor-steve-hilton": {
     "candidateId": "governor-steve-hilton",
-    "researchStatus": "completed",
-    "summary": [
-      {
-        "sentiment": "negative",
-        "text": "Wants to keep California as the \"AI Capital of the World,\" by avoiding preemptive regulation of evolving technologies. Wants fewer barriers for growth in software and computing."
-      },
-      {
-        "sentiment": "negative",
-        "text": "Uses AI-generated content extensively in his campaign advertising."
-      },
-      {
-        "sentiment": "negative",
-        "text": "Claims that Sam Altman and Dario Amodei have been catastrophic for public trust in AI due to their \"doom-laden\" predictions."
-      },
-      {
-        "sentiment": "neutral",
-        "text": "Supports retraining for displaced workers."
-      },
-      {
-        "sentiment": "positive",
-        "text": "Supports basic accountability for AI companies, with guardrails to prevent fraud and safeguard intellectual property. Wants to protect children and pause AI adoption in classrooms until 2027."
-      },
-      {
-        "sentiment": "positive",
-        "text": "Wants to ban AI from deciding who gets fired or disciplined."
-      }
-    ],
-    "topics": [
-      {
-        "topic": "AI Regulation",
-        "evidence": "Aims to keep California as the global AI capital by enforcing basic accountability while avoiding sweeping, preemptive regulation on evolving technologies. Supports guardrails to protect children, prevent fraud/impersonation, and safeguard intellectual property. Criticized OpenAI and Anthropic leadership for 'doom-laden' predictions.",
-        "sources": [
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "ADOPT",
+        "items": [
           {
-            "label": "Steve Hilton: Keep California the AI Capital of the World",
-            "url": "https://stevehiltonforgovernor.com/policies/keep-california-the-ai-capital-of-the-world",
-            "accessed": "2026-09"
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "Make California a global leader for AI companies by enforcing basic accountability but avoiding sweeping, preemptive regulation on evolving technologies"
+          }
+        ],
+        "sources": [
+          "https://stevehiltonforgovernor.com/policies/keep-california-the-ai-capital-of-the-world"
+        ]
+      },
+      "Economic displacement": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Retrain displaced workers and expand vocational and technical education rather than controlling technology"
           },
           {
-            "label": "Politico: Steve Hilton slams AI leaders",
-            "url": "https://www.politico.com/news/2026/08/11/steve-hilton-slams-ai-leaders-california-governor-01034472",
-            "accessed": "2026-09"
-          }
-        ]
-      },
-      {
-        "topic": "Worker Protections",
-        "evidence": "Supports banning AI from deciding who gets fired, disciplined, demoted, or deactivated, requiring a named human decision-maker. Supports retraining programs and vocational education for displaced workers.",
-        "sources": [
-          {
-            "label": "Yahoo News: GOP nominee Steve Hilton on worker protections",
-            "url": "https://www.yahoo.com/news/politics/articles/gop-nominee-steve-hilton-says-113109525.html",
-            "accessed": "2026-09"
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Ban AI from deciding who gets fired, disciplined, demoted, or deactivated."
           },
           {
-            "label": "Steve Hilton on X: Banning AI firings",
-            "url": "https://x.com/SteveHiltonx/status/2095332702211756490",
-            "accessed": "2026-09"
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Include a named human decision-maker to hear the worker's side"
           }
+        ],
+        "sources": [
+          "https://stevehiltonforgovernor.com/policies/keep-california-the-ai-capital-of-the-world",
+          "https://www.yahoo.com/news/politics/articles/gop-nominee-steve-hilton-says-113109525.html",
+          "https://x.com/SteveHiltonx/status/2095332702211756490"
         ]
       },
-      {
-        "topic": "Education and Classroom AI",
-        "evidence": "Proposes barring Big Tech companies from setting academic standards and writing curriculum in California classrooms. Wants to pause AI adoption in classrooms until 2027 to research appropriate age levels.",
-        "sources": [
+      "Economic growth and datacenters": {
+        "stance": "ADOPT",
+        "items": [
           {
-            "label": "Steve Hilton: Get Big Tech Out of the Classroom",
-            "url": "https://stevehiltonforgovernor.com/policies/get-big-tech-out-of-the-classroom",
-            "accessed": "2026-09"
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "Faster approvals and fewer barriers for growth in energy, manufacturing, infrastructure, computing, and software"
           }
+        ],
+        "sources": [
+          "https://stevehiltonforgovernor.com/policies/keep-california-the-ai-capital-of-the-world"
         ]
       },
-      {
-        "topic": "Campaign Use of AI",
-        "evidence": "Uses AI-generated video and content extensively in campaign advertising.",
-        "sources": [
+      "Generative AI and intellectual property": {
+        "stance": "MIXED",
+        "items": [
           {
-            "label": "Steve Hilton Campaign: Hero Ad (AI-Generated Video)",
-            "url": "https://stevehiltonforgovernor.com/",
-            "accessed": "2026-09"
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Guardrails to protect children, prevent fraud and impersonation, and safeguard intellectual property and identity"
+          },
+          {
+            "type": "action_taken",
+            "stance": "ADOPT",
+            "details": "Uses AI-generated content extensively in his campaign advertising."
           }
+        ],
+        "sources": [
+          "https://stevehiltonforgovernor.com/policies/keep-california-the-ai-capital-of-the-world"
         ]
       },
-      {
-        "topic": "Energy and Infrastructure",
-        "evidence": "Wants fewer barriers for growth in computing and software, and seeks to expand California energy infrastructure via natural gas and nuclear power to support AI growth.",
-        "sources": [
+      "Education": {
+        "stance": "REGULATE",
+        "items": [
           {
-            "label": "Steve Hilton: Keep California the AI Capital of the World",
-            "url": "https://stevehiltonforgovernor.com/policies/keep-california-the-ai-capital-of-the-world",
-            "accessed": "2026-09"
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Pause AI adoption in classrooms in California until further research is done (in 2027) to understand the appropriate grade level to introduce AI"
           }
+        ],
+        "sources": [
+          "https://stevehiltonforgovernor.com/policies/get-big-tech-out-of-the-classroom"
         ]
       }
-    ],
+    },
     "lastResearched": "2026-09"
   },
   "lt-governor-fiona-ma": {
     "candidateId": "lt-governor-fiona-ma",
-    "researchStatus": "completed",
-    "summary": "Limited information available. Visited an AI and robotics lab showcase and expressed support for robotics making the lives of law enforcement and firefighters safer; discussed growing California's economy.",
-    "topics": [
-      {
-        "topic": "Economic Growth and Robotics",
-        "evidence": "Visited an AI and robotics lab showcase at Faraday Future and expressed support for robotics making the lives of first responders (firefighters and police) safer, while noting California's ambition to expand its economy.",
-        "sources": [
-          {
-            "label": "BusinessWire: Fiona Ma Visits Faraday Future AI & Robotics Lab",
-            "url": "https://www.businesswire.com/news/home/20260416133067/en/California-State-Treasurer-Fiona-Ma-Visits-Faraday-Futures-Headquarters-and-Unveils-EAI-Robotics-Education-Innovation-Lab-FF-EAI-Ecosystem-Strategy-to-Form-a-Closed-Loop-Supporting-Californias-Ambition-to-Be-the-Worlds-Third-Largest-Economy",
-            "accessed": "2026-09"
-          }
-        ]
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
       }
-    ],
+    },
     "lastResearched": "2026-09"
   },
   "lt-governor-gloria-romero": {
     "candidateId": "lt-governor-gloria-romero",
-    "researchStatus": "completed",
-    "summary": "None available. Running mate of Steve Hilton. No stance on AI found on campaign website.",
-    "topics": [],
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
     "lastResearched": "2026-09"
   },
   "sec-of-state-shirley-weber": {
     "candidateId": "sec-of-state-shirley-weber",
-    "researchStatus": "completed",
-    "summary": "Passed legislation to prohibit materially deceptive election communication and AI altered ads within 120 days of an election (AB 2839) and prioritizes election cybersecurity.",
-    "topics": [
-      {
-        "topic": "misinformation_election_integrity",
-        "evidence": "Passed and implemented California AB 2839, prohibiting materially deceptive campaign ads and election communications within 120 days of an election without disclosing alteration. Mentions improving Secretary of State cybersecurity policies to protect elections.",
-        "sources": [
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "sec-of-state-donald-wagner": {
+    "candidateId": "sec-of-state-donald-wagner",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "controller-malia-cohen": {
+    "candidateId": "controller-malia-cohen",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "REGULATE",
+        "items": [
           {
-            "label": "California Legislative Information: AB-2839 Deceptive Election Content",
-            "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB2839",
-            "accessed": "2026-09"
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Support low income communities with job creation/training."
+          }
+        ],
+        "sources": [
+          "https://www.maliacohenforca.com/issues/an-economy-that-works-for-all-californians?source=e8ce6a11-57ee-4f2a-a7cb-e471a425d116"
+        ]
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "ADOPT",
+        "items": [
+          {
+            "type": "action_taken",
+            "stance": "ADOPT",
+            "details": "Worked with AI companies such as OpenAI and Glean to learn how to use AI to improve government process (e.g., audits and tax functions)"
+          }
+        ],
+        "sources": [
+          "https://www.facebook.com/MaliaCohen/videos/in-the-technology-capital-of-the-world-its-important-government-has-a-front-and-/1669642714112209/"
+        ]
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "controller-herb-morgan": {
+    "candidateId": "controller-herb-morgan",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "ADOPT",
+        "items": [
+          {
+            "type": "action_taken",
+            "stance": "ADOPT",
+            "details": "Built a model using AI to scrape currently-available financial data."
+          }
+        ],
+        "sources": [
+          "https://californiaradicaltransparency.com/#reports",
+          "https://finance.yahoo.com/economy/policy/articles/herb-w-morgan-launches-revamped-143600576.html"
+        ]
+      },
+      "Generative AI and intellectual property": {
+        "stance": "ADOPT",
+        "items": [
+          {
+            "type": "action_taken",
+            "stance": "ADOPT",
+            "details": "Uses AI-generated content extensively in his campaign advertising. Website includes an AI chatbot."
+          }
+        ],
+        "sources": [
+          "https://californiaradicaltransparency.com/#reports",
+          "https://finance.yahoo.com/economy/policy/articles/herb-w-morgan-launches-revamped-143600576.html"
+        ]
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "treasurer-eleni-kounalakis": {
+    "candidateId": "treasurer-eleni-kounalakis",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MIXED",
+        "items": [
+          {
+            "type": "action_taken",
+            "stance": "MIXED",
+            "details": "Met with UK ambassador to discuss economic ties to AI developments"
+          }
+        ],
+        "sources": [
+          "https://ltg.ca.gov/2024/03/06/january-2024-round-up/#:~:text=U%2EK%2E%20Ambassador%20Visits%20the%20Golden%20State"
+        ]
+      },
+      "Generative AI and intellectual property": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "action_taken",
+            "stance": "REGULATE",
+            "details": "Supported letter condemning Scott Wiener's usage of AI impersonation in politics"
+          }
+        ],
+        "sources": [
+          "https://x.com/EleniForCA/status/2085498631621427232"
+        ]
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "treasurer-jennifer-hawks": {
+    "candidateId": "treasurer-jennifer-hawks",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "ADOPT",
+        "items": [
+          {
+            "type": "action_taken",
+            "stance": "ADOPT",
+            "details": "Campaign website contains heavily AI generated content (images, AI generated music)"
+          }
+        ],
+        "sources": [
+          "https://hawksforus.com/"
+        ]
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "attorney-general-rob-bonta": {
+    "candidateId": "attorney-general-rob-bonta",
+    "noAiStanceFound": false,
+    "tags": [
+      "Enforced Legislation"
+    ],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "action_taken",
+            "stance": "REGULATE",
+            "details": "Opened an investigation into OpenAI's Hugging Face hack"
           },
           {
-            "label": "Dr. Shirley Weber: Priorities",
-            "url": "https://drshirleyweber.com/priorities/",
-            "accessed": "2026-09"
+            "type": "action_taken",
+            "stance": "ADOPT",
+            "details": "Allowed OpenAI to undergo a controversial restructuring to signifiantly bolster its for-profit arm as long as they committed to staying in California and making their technology safer for children"
           }
+        ],
+        "sources": [
+          "https://www.politico.com/news/2026/09/04/california-investigation-openai-hugging-face-hack-01065800",
+          "https://www.politico.com/news/2025/10/28/openai-business-restructuring-california-00625383"
+        ]
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "action_taken",
+            "stance": "REGULATE",
+            "details": "Issued two legal advisories in California around AI, highlighting the illegality of using AI for deceptive purposes in business, reiterating how data privacy and retention laws apply to AI training data, and mentioning several important laws around AI voices in telemarketing, visible markings in AI-generated content, disclosures for AI-generated content in political campaigns, etc."
+          },
+          {
+            "type": "action_taken",
+            "stance": "REGULATE",
+            "details": "Expansion of Attorney General Bonta's AI enforcement efforts led to legal firms recommending increased attention to AI transparency laws, vendor compliance, and audits of IP/outputs"
+          },
+          {
+            "type": "action_taken",
+            "stance": "REGULATE",
+            "details": "Investigated xAI incident with their AI systems generating sexualized images"
+          }
+        ],
+        "sources": [
+          "https://oag.ca.gov/news/press-releases/attorney-general-bonta-issues-legal-advisories-application-california-law-ai",
+          "https://oag.ca.gov/system/files/attachments/press-docs/Legal%20Advisory%20-%20Application%20of%20Existing%20CA%20Laws%20to%20Artificial%20Intelligence.pdf",
+          "https://oag.ca.gov/system/files/attachments/press-docs/Final%20Legal%20Advisory%20-%20Application%20of%20Existing%20CA%20Laws%20to%20Artificial%20Intelligence%20in%20Healthcare.pdf",
+          "https://www.fisherphillips.com/en/insights/insights/court-upholds-california-ai-transparency-law",
+          "https://www.reuters.com/legal/litigation/california-builds-ai-oversight-unit-presses-xai-investigation-2026-02-18/"
+        ]
+      },
+      "Education": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Prohibit \"companion chatbot\" usage for young kids"
+          }
+        ],
+        "sources": [
+          "https://oag.ca.gov/news/press-releases/attorney-general-bonta-supports-ai-legislation-aiming-protect-children-companion"
         ]
       }
+    },
+    "lastResearched": "2026-09"
+  },
+  "attorney-general-michael-gates": {
+    "candidateId": "attorney-general-michael-gates",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "ADOPT",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "Raised concerns about \"turning the office into an anti-innovation bureaucracy\"; wanted to prioritize actual harms and protecting constitutional rights"
+          }
+        ],
+        "sources": [
+          "https://www.ocregister.com/2026/05/05/michael-gates-california-attorney-general-candidate-2026-primary-election-questionnaire/#:~:text=What%20do%20you%20see%20as%20the%20attorney%20general%E2%80%99s%20role%20in%20regulating%20artificial%20intelligence%3F%20%28Please%20answer%20in%20250%20words%20or%20less%2E%29"
+        ]
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "ADOPT",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "When asked about Attorney General's role in regulating AI, noted that enforcement should be centered around existing laws that are broken by AI (scamming, impersonation, exploiting children)"
+          }
+        ],
+        "sources": [
+          "https://www.ocregister.com/2026/05/05/michael-gates-california-attorney-general-candidate-2026-primary-election-questionnaire/#:~:text=What%20do%20you%20see%20as%20the%20attorney%20general%E2%80%99s%20role%20in%20regulating%20artificial%20intelligence%3F%20%28Please%20answer%20in%20250%20words%20or%20less%2E%29"
+        ]
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "insurance-commissioner-ben-allen": {
+    "candidateId": "insurance-commissioner-ben-allen",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "ADOPT",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "Proposed using AI to increase enrollment in government assistance programs"
+          }
+        ],
+        "sources": [
+          "https://lhc.ca.gov/ai-how-the-state-should-acquire-applications-and-how-to-assess-the-risks/"
+        ]
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "insurance-commissioner-jane-kim": {
+    "candidateId": "insurance-commissioner-jane-kim",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "superintendent-richard-barrera": {
+    "candidateId": "superintendent-richard-barrera",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "For generative AI, believes state should set clear rules for privacy, data security, and transparency. Districts should only use generative AI after safety guardrails are established and tools clearly improve learning."
+          }
+        ],
+        "sources": [
+          "https://www.sandiegouniontribune.com/2026/05/07/qa-meet-richard-barrera-candidate-for-california-state-superintendent-of-public-instruction/",
+          "https://www.ocregister.com/2026/05/05/richard-barrera-california-superintendent-of-public-instruction-candidate-2026-primary-election-questionnaire/"
+        ]
+      },
+      "Education": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Believes in prioritizing student safety and mental health for new technologies"
+          }
+        ],
+        "sources": [
+          "https://www.sandiegouniontribune.com/2026/05/07/qa-meet-richard-barrera-candidate-for-california-state-superintendent-of-public-instruction/",
+          "https://www.ocregister.com/2026/05/05/richard-barrera-california-superintendent-of-public-instruction-candidate-2026-primary-election-questionnaire/"
+        ]
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "superintendent-sonja-shaw": {
+    "candidateId": "superintendent-sonja-shaw",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Worried that AI is eroding students' critical thinking skills, calling for more research and a group to study artificial intelligence."
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Wants to establish a commission for AI in education, tracking emerging technology, studying real-world implementations in classrooms, and determine how AI can be used as an effective teaching tool rather than a crutch."
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Believes that the state should provide a framework for districts on how to use AI, but not a blanket mandate."
+          }
+        ],
+        "sources": [
+          "https://edsource.org/2026/california-superintendent-candidates-forums/756621",
+          "https://www.ocregister.com/2026/05/05/sonja-shaw-california-superintendent-of-public-instruction-candidate-2026-primary-election-questionnaire/"
+        ]
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "boe-d2-sally-lieber": {
+    "candidateId": "boe-d2-sally-lieber",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "boe-d2-john-pimentel": {
+    "candidateId": "boe-d2-john-pimentel",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-kelli-evans": {
+    "candidateId": "court-of-appeal-kelli-evans",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-joshua-groban": {
+    "candidateId": "court-of-appeal-joshua-groban",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-charles-smiley": {
+    "candidateId": "court-of-appeal-charles-smiley",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-kathleen-banke": {
+    "candidateId": "court-of-appeal-kathleen-banke",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-monique-wilson": {
+    "candidateId": "court-of-appeal-monique-wilson",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-therese-stewart": {
+    "candidateId": "court-of-appeal-therese-stewart",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-tara-desautels": {
+    "candidateId": "court-of-appeal-tara-desautels",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-michelle-kim": {
+    "candidateId": "court-of-appeal-michelle-kim",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-gregory-weingart": {
+    "candidateId": "court-of-appeal-gregory-weingart",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-ioana-petrou": {
+    "candidateId": "court-of-appeal-ioana-petrou",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-victor-rodriguez": {
+    "candidateId": "court-of-appeal-victor-rodriguez",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-tracie-brown": {
+    "candidateId": "court-of-appeal-tracie-brown",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-mark-simons": {
+    "candidateId": "court-of-appeal-mark-simons",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-danny-chou": {
+    "candidateId": "court-of-appeal-danny-chou",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-gordon-burns": {
+    "candidateId": "court-of-appeal-gordon-burns",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-steve-goorvitch": {
+    "candidateId": "court-of-appeal-steve-goorvitch",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-anne-richardson": {
+    "candidateId": "court-of-appeal-anne-richardson",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-rashida-adams": {
+    "candidateId": "court-of-appeal-rashida-adams",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-mark-hanasono": {
+    "candidateId": "court-of-appeal-mark-hanasono",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-helen-zukin": {
+    "candidateId": "court-of-appeal-helen-zukin",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-audra-mori": {
+    "candidateId": "court-of-appeal-audra-mori",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-nicholas-daum": {
+    "candidateId": "court-of-appeal-nicholas-daum",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-armen-tamzarian": {
+    "candidateId": "court-of-appeal-armen-tamzarian",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-brian-hoffstadt": {
+    "candidateId": "court-of-appeal-brian-hoffstadt",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-tari-cody": {
+    "candidateId": "court-of-appeal-tari-cody",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-kenneth-yegan": {
+    "candidateId": "court-of-appeal-kenneth-yegan",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-gonzalo-martinez": {
+    "candidateId": "court-of-appeal-gonzalo-martinez",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-natalie-stone": {
+    "candidateId": "court-of-appeal-natalie-stone",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-john-wiley": {
+    "candidateId": "court-of-appeal-john-wiley",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-matthew-scherb": {
+    "candidateId": "court-of-appeal-matthew-scherb",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-victor-viramontes": {
+    "candidateId": "court-of-appeal-victor-viramontes",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-laurie-earl": {
+    "candidateId": "court-of-appeal-laurie-earl",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-shama-mesiwala": {
+    "candidateId": "court-of-appeal-shama-mesiwala",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-david-sapp": {
+    "candidateId": "court-of-appeal-david-sapp",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-lauri-damrell": {
+    "candidateId": "court-of-appeal-lauri-damrell",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-stacy-eurie": {
+    "candidateId": "court-of-appeal-stacy-eurie",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-aimee-feinberg": {
+    "candidateId": "court-of-appeal-aimee-feinberg",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-jonathan-renner": {
+    "candidateId": "court-of-appeal-jonathan-renner",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-eran-bermudez": {
+    "candidateId": "court-of-appeal-eran-bermudez",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-jose-castillo": {
+    "candidateId": "court-of-appeal-jose-castillo",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-truc-do": {
+    "candidateId": "court-of-appeal-truc-do",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-lisa-rodriguez": {
+    "candidateId": "court-of-appeal-lisa-rodriguez",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-david-rubin": {
+    "candidateId": "court-of-appeal-david-rubin",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-william-dato": {
+    "candidateId": "court-of-appeal-william-dato",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-julia-kelety": {
+    "candidateId": "court-of-appeal-julia-kelety",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-corey-lee": {
+    "candidateId": "court-of-appeal-corey-lee",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-arlan-harrell": {
+    "candidateId": "court-of-appeal-arlan-harrell",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-michael-raphael": {
+    "candidateId": "court-of-appeal-michael-raphael",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-joanne-motoike": {
+    "candidateId": "court-of-appeal-joanne-motoike",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-nathan-scott": {
+    "candidateId": "court-of-appeal-nathan-scott",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-juliet-macauley": {
+    "candidateId": "court-of-appeal-juliet-macauley",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-martha-gooding": {
+    "candidateId": "court-of-appeal-martha-gooding",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-thomas-delaney": {
+    "candidateId": "court-of-appeal-thomas-delaney",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-deborah-servino": {
+    "candidateId": "court-of-appeal-deborah-servino",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-sonny-sandhu": {
+    "candidateId": "court-of-appeal-sonny-sandhu",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-amy-guerra": {
+    "candidateId": "court-of-appeal-amy-guerra",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-kathleen-meehan": {
+    "candidateId": "court-of-appeal-kathleen-meehan",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-mark-snauffer": {
+    "candidateId": "court-of-appeal-mark-snauffer",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-thomas-desantos": {
+    "candidateId": "court-of-appeal-thomas-desantos",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-daniel-bromberg": {
+    "candidateId": "court-of-appeal-daniel-bromberg",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-charles-wilson-ii": {
+    "candidateId": "court-of-appeal-charles-wilson-ii",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-charles-adams": {
+    "candidateId": "court-of-appeal-charles-adams",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-frederick-chung": {
+    "candidateId": "court-of-appeal-frederick-chung",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "court-of-appeal-allison-marston": {
+    "candidateId": "court-of-appeal-allison-marston",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "assessor-joaquin-torres": {
+    "candidateId": "assessor-joaquin-torres",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "pd-manohar-raju": {
+    "candidateId": "pd-manohar-raju",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d2-nicholas-berg": {
+    "candidateId": "supervisor-d2-nicholas-berg",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d2-guy-mccoy": {
+    "candidateId": "supervisor-d2-guy-mccoy",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d2-monthanus-ratanapakdee": {
+    "candidateId": "supervisor-d2-monthanus-ratanapakdee",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d2-stephen-sherrill": {
+    "candidateId": "supervisor-d2-stephen-sherrill",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MIXED",
+        "items": [
+          {
+            "type": "action_taken",
+            "stance": "MISC",
+            "details": "When US government banned Anthropic due to its stance prohibiting AI for mass surveillance, Sherrill released a video affirming his commitment to defending San Francisco-based AI companies from being coerced by the federal governement"
+          }
+        ],
+        "sources": [
+          "https://www.instagram.com/reels/DVR8c9gkaRC/"
+        ]
+      },
+      "Economic displacement": {
+        "stance": "ADOPT",
+        "items": [
+          {
+            "type": "action_taken",
+            "stance": "ADOPT",
+            "details": "Expressed support for allowing city employees to have access to Microsoft Copilot Chat"
+          }
+        ],
+        "sources": [
+          "https://www.sf.gov/news-mayor-lurie-brings-ai-technology-to-san-francisco-government-cementing-city-as-global-ai-leader"
+        ]
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d4-albert-chow": {
+    "candidateId": "supervisor-d4-albert-chow",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d4-jeremy-julian-greco": {
+    "candidateId": "supervisor-d4-jeremy-julian-greco",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MIXED",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "In preparation for the AI economy, supports workforce training and educational opportunities for students and workers"
+          },
+          {
+            "type": "plan",
+            "stance": "MIXED",
+            "details": "Generally supports innovation while protecting workers and artists; wants technological progress to benefit all San Franciscans."
+          }
+        ],
+        "sources": [
+          "https://jeremygreco2026.com/why-running"
+        ]
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d4-alan-wong": {
+    "candidateId": "supervisor-d4-alan-wong",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d6-alex-behrend": {
+    "candidateId": "supervisor-d6-alex-behrend",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d6-matt-dorsey": {
+    "candidateId": "supervisor-d6-matt-dorsey",
+    "noAiStanceFound": false,
+    "tags": [
+      "Controversy",
+      "Passed Legislation"
     ],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d8-gary-mccoy": {
+    "candidateId": "supervisor-d8-gary-mccoy",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d8-michael-t-nguyen": {
+    "candidateId": "supervisor-d8-michael-t-nguyen",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d8-darshini-patel": {
+    "candidateId": "supervisor-d8-darshini-patel",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "ADOPT",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "Supports using AI translation to make public hearings multilingual"
+          }
+        ],
+        "sources": [
+          "https://votedarshini.com/platform#:~:text=AI%20translation%20costs%20%24300%20per%20meeting%20and%20eliminates%20every%20one%20of%20those%20barriers"
+        ]
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d8-emanuel-manny-yekutiel": {
+    "candidateId": "supervisor-d8-emanuel-manny-yekutiel",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d10-pearci-pj-bastiany-iii": {
+    "candidateId": "supervisor-d10-pearci-pj-bastiany-iii",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d10-dionjay-dj-brookter": {
+    "candidateId": "supervisor-d10-dionjay-dj-brookter",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Supports a moratorium on data centers and even a permanent ban, regardless of size"
+          }
+        ],
+        "sources": [
+          "https://missionlocal.org/2026/09/meet-the-district-10-candidates-data-center-moratorium/"
+        ]
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d10-deandra-bryant": {
+    "candidateId": "supervisor-d10-deandra-bryant",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d10-theo-ellington": {
+    "candidateId": "supervisor-d10-theo-ellington",
+    "noAiStanceFound": false,
+    "tags": [
+      "Controversy"
+    ],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Supports moratorium on data centers in District 10, until regulations are in place to assess environmental/water/energy impact and require companies to pay the full cost of power upgrades"
+          },
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Wants to modernize access to information technologies and AI tools for small businesses to avoid large business monopolies on information"
+          }
+        ],
+        "sources": [
+          "https://missionlocal.org/2026/09/meet-the-district-10-candidates-data-center-moratorium/",
+          "https://www.theoellington.com/vision"
+        ]
+      },
+      "Generative AI and intellectual property": {
+        "stance": "ADOPT",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "Supports sharing data between technology companies (and partners in the private sectory) and police departments to reduce crime"
+          }
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=5-XCVYq0aIQ"
+        ]
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d10-jr-eppler": {
+    "candidateId": "supervisor-d10-jr-eppler",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "REGULATE",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "REGULATE",
+            "details": "Supports a moratorium on data centers in District 10 until the city establishes clear standards for their locations and cumulative impacts. Wants to assess implications on the electrical grid, water supply, backup diesel generation, air quality, noise, and neighborhood health"
+          }
+        ],
+        "sources": [
+          "https://missionlocal.org/2026/09/meet-the-district-10-candidates-data-center-moratorium/"
+        ]
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d10-ellsworth-ell-m-jennison-jr": {
+    "candidateId": "supervisor-d10-ellsworth-ell-m-jennison-jr",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d10-mike-trouble-lin": {
+    "candidateId": "supervisor-d10-mike-trouble-lin",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "ADOPT",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "Wants to use AI to improve transportation efficiency"
+          }
+        ],
+        "sources": [
+          "https://thevoicesf.org/seven-candidates-face-off-in-first-district-10-supervisor-community-forum/"
+        ]
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d10-jamo-muhammad": {
+    "candidateId": "supervisor-d10-jamo-muhammad",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d10-jessica-pessecow": {
+    "candidateId": "supervisor-d10-jessica-pessecow",
+    "noAiStanceFound": true,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "supervisor-d10-shawn-m-richard": {
+    "candidateId": "supervisor-d10-shawn-m-richard",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MIXED",
+        "items": [
+          {
+            "type": "plan",
+            "stance": "ADOPT",
+            "details": "Supports AI and digital literacy training at community centers and heavy investment into vocational training for AI-proof skilled trades"
+          }
+        ],
+        "sources": [
+          "https://www.shawnmrichard4d10.com/issues"
+        ]
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "boe-autumn-brown-garibay": {
+    "candidateId": "boe-autumn-brown-garibay",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "boe-virginia-cheung": {
+    "candidateId": "boe-virginia-cheung",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "boe-alida-fisher": {
+    "candidateId": "boe-alida-fisher",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "boe-ryan-hazelton": {
+    "candidateId": "boe-ryan-hazelton",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "boe-phil-kim": {
+    "candidateId": "boe-phil-kim",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "boe-laurance-lee": {
+    "candidateId": "boe-laurance-lee",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "boe-reina-tello": {
+    "candidateId": "boe-reina-tello",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "boe-tim-tung": {
+    "candidateId": "boe-tim-tung",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "ccc-elijah-ball": {
+    "candidateId": "ccc-elijah-ball",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "ccc-rome-moses-jones": {
+    "candidateId": "ccc-rome-moses-jones",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "ccc-monroe-lace": {
+    "candidateId": "ccc-monroe-lace",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "ccc-leah-lacroix": {
+    "candidateId": "ccc-leah-lacroix",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "ccc-jeremy-lee": {
+    "candidateId": "ccc-jeremy-lee",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "ccc-bunny-mcfadden": {
+    "candidateId": "ccc-bunny-mcfadden",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "ccc-erwin-tam": {
+    "candidateId": "ccc-erwin-tam",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "ccc-lisa-wynn": {
+    "candidateId": "ccc-lisa-wynn",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
+    "lastResearched": "2026-09"
+  },
+  "ccc-partial-term-ruth-ferguson": {
+    "candidateId": "ccc-partial-term-ruth-ferguson",
+    "noAiStanceFound": false,
+    "tags": [],
+    "categories": {
+      "Superintelligence risks": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic displacement": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Economic growth and datacenters": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Generative AI and intellectual property": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      },
+      "Education": {
+        "stance": "MISC",
+        "items": [],
+        "sources": []
+      }
+    },
     "lastResearched": "2026-09"
   }
 }

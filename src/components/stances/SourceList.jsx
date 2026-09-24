@@ -27,18 +27,41 @@ const Item = styled.li`
   }
 `;
 
+function formatSourceLabel(source) {
+  if (source && typeof source === 'object' && source.label) {
+    return source.label;
+  }
+  const url = typeof source === 'string' ? source : source?.url;
+  if (!url) return 'Source link';
+  try {
+    const parsed = new URL(url);
+    const domain = parsed.hostname.replace(/^www\./, '');
+    const path = parsed.pathname.length > 1 ? parsed.pathname.replace(/\/$/, '') : '';
+    const full = `${domain}${path}`;
+    return full.length > 55 ? `${full.slice(0, 52)}...` : full;
+  } catch (e) {
+    return url.replace(/^https?:\/\/(www\.)?/, '');
+  }
+}
+
 export default function SourceList({ sources = [] }) {
-  if (!sources.length) return null;
+  if (!sources || !sources.length) return null;
 
   return (
     <List>
-      {sources.map((source, i) => (
-        <Item key={`${source.url}-${i}`}>
-          <a href={source.url} target="_blank" rel="noreferrer">
-            {source.label}
-          </a>
-        </Item>
-      ))}
+      {sources.map((source, i) => {
+        const url = typeof source === 'string' ? source : source?.url;
+        if (!url) return null;
+        const label = formatSourceLabel(source);
+
+        return (
+          <Item key={`${url}-${i}`}>
+            <a href={url} target="_blank" rel="noopener noreferrer">
+              {label}
+            </a>
+          </Item>
+        );
+      })}
     </List>
   );
 }
