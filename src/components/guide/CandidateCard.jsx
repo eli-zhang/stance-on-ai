@@ -107,6 +107,7 @@ const IncumbentBadge = styled.span`
   align-items: center;
   user-select: none;
   font-family: 'Google Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin-top: -4px;
 `;
 
 const PartyBadge = styled.span`
@@ -122,6 +123,7 @@ const PartyBadge = styled.span`
   align-items: center;
   user-select: none;
   font-family: 'Google Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin-top: -4px;
 `;
 
 const Divider = styled.hr`

@@ -10,6 +10,8 @@ const List = styled.ul`
 const Item = styled.li`
   margin-bottom: 0.35rem;
   line-height: 1.45;
+  overflow-wrap: break-word;
+  word-break: break-all;
 
   a {
     color: #1a1a2e;
