@@ -1,6 +1,5 @@
 import styled from 'styled-components';
 import { Container } from 'react-bootstrap';
-import { getElection } from '../../data';
 
 const HeroSection = styled.header`
   background: rgb(245, 240, 232);
@@ -22,8 +21,6 @@ const Lead = styled.p`
 `;
 
 export default function Hero() {
-  const election = getElection();
-
   return (
     <HeroSection id="top">
       <Container>

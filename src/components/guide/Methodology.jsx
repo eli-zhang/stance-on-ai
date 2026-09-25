@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { Container, Alert } from 'react-bootstrap';
+import { Container } from 'react-bootstrap';
 
 const Section = styled.section`
   padding: 2.5rem 0;
@@ -13,10 +13,6 @@ const Heading = styled.h2`
   font-weight: 600;
   margin-bottom: 0.75rem;
 `;
-
-const Link = styled.a`
-  color: #553333;
-`
 
 export default function Methodology({ researchStatus }) {
   return (
