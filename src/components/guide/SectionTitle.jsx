@@ -4,7 +4,7 @@ const Wrapper = styled.div`
   display: flex;
   flex-direction: row;
   align-items: center;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.5rem;
 `;
 
 const NumberCircle = styled.div`
@@ -27,7 +27,7 @@ const NumberCircle = styled.div`
 const Heading = styled.h2`
   font-family: 'Newsreader', serif;
   font-size: 1.8rem;
-  font-weight: 700;
+  font-weight: 600;
   margin: 0;
   line-height: 1.2;
   padding-top: 0.2em;

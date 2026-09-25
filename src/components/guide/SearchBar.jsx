@@ -8,7 +8,7 @@ const Section = styled.section`
 `;
 
 const Heading = styled.h2`
-  font-family: 'Georgia', serif;
+  font-family: 'Newsreader', serif;
   font-size: 1.5rem;
   margin-bottom: 0.75rem;
 `;
@@ -18,12 +18,9 @@ export default function SearchBar({ searchQuery, onSearchChange }) {
     <Section id="search">
       <Container>
         <Heading>Search all candidates</Heading>
-        <p className="text-muted mb-3">
-          Filter by candidate name, office, or stance.
-        </p>
         <Form.Control
           type="search"
-          placeholder="Search candidates, offices, stances…"
+          placeholder="Search by candidate, office, or stance…"
           value={searchQuery}
           onChange={(e) => onSearchChange(e.target.value)}
           style={{ maxWidth: '28rem' }}

@@ -86,7 +86,7 @@ const PositionSubtitle = styled.div`
 `;
 
 const CandidateName = styled.h2`
-  font-family: 'Newsreader', Georgia, serif;
+  font-family: 'Newsreader', serif;
   font-size: 1.65rem;
   font-weight: 700;
   color: #212529;
@@ -416,12 +416,12 @@ export default function CandidateModal({ show, onHide, candidate, contest, stanc
   // Extract categories with either items or sources
   const categoriesList = stance?.categories
     ? Object.entries(stance.categories)
-        .map(([title, data]) => ({ title, data }))
-        .filter(
-          ({ data }) =>
-            (data.items && data.items.length > 0) ||
-            (data.sources && data.sources.length > 0)
-        )
+      .map(([title, data]) => ({ title, data }))
+      .filter(
+        ({ data }) =>
+          (data.items && data.items.length > 0) ||
+          (data.sources && data.sources.length > 0)
+      )
     : [];
 
   // Collect all unique sources across all categories

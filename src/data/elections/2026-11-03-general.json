@@ -9,7 +9,7 @@
   "contests": [
     {
       "id": "us-rep-ca11",
-      "title": "United States Representative, District 11",
+      "title": "US Representative, District 11",
       "level": "federal",
       "district": 11,
       "candidateIds": [
@@ -19,7 +19,7 @@
     },
     {
       "id": "us-rep-ca15",
-      "title": "United States Representative, District 15",
+      "title": "US Representative, District 15",
       "level": "federal",
       "district": 15,
       "candidateIds": [

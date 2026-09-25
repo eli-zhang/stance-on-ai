@@ -5,33 +5,21 @@ import { getElection } from '../../data';
 const HeroSection = styled.header`
   background: rgb(245, 240, 232);
   color: #454545;
-  padding: 3.5rem 0 3rem;
+  padding: 3.5rem 0px 2rem 0px
 `;
 
 const Title = styled.h1`
   font-family: 'Prata', serif;
-  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-size: 3.5rem;
   font-weight: 400;
   margin-bottom: 1rem;
 `;
 
 const Lead = styled.p`
-  font-size: 1.125rem;
-  max-width: 42rem;
+  font-size: 1rem;
   line-height: 1.6;
   opacity: 0.92;
 `;
-
-const Meta = styled.p`
-  font-size: 0.875rem;
-  opacity: 0.75;
-  margin-top: 1.5rem;
-  margin-bottom: 0;
-`;
-
-const Link = styled.a`
-  color: #553333;
-`
 
 export default function Hero() {
   const election = getElection();
@@ -40,12 +28,9 @@ export default function Hero() {
     <HeroSection id="top">
       <Container>
         <Title>Stance on AI</Title>
-        <Lead>
-          Info on each candidate's stance on AI, specific to San Francisco.
-        </Lead>
-        <Meta>
-          <Link href={election.link} target="_blank" rel="noopener noreferrer">{election.name}</Link> · Roster as of {election.rosterAsOf}
-        </Meta>
+        <Lead><i>
+          Info on each candidate's stance on AI, specific to San Francisco. Last updated September 25th, 2026!
+        </i></Lead>
       </Container>
     </HeroSection>
   );

@@ -3,7 +3,7 @@ import styled from 'styled-components';
 import { Container, Alert } from 'react-bootstrap';
 import Hero from '../components/guide/Hero';
 import DistrictFinder from '../components/guide/DistrictFinder';
-import SearchBar from '../components/search/SearchBar';
+import SearchBar from '../components/guide/SearchBar';
 import RaceSection from '../components/guide/RaceSection';
 import CandidateModal from '../components/guide/CandidateModal';
 import Methodology from '../components/guide/Methodology';
@@ -20,11 +20,11 @@ const RacesSection = styled.section`
 const LevelHeading = styled.h3`
   font-family: 'Newsreader', serif;
   font-size: 1.6rem;
-  font-weight: 600;
+  font-weight: 500;
   color: #4c4c4cff;
   margin: 2rem 0 1.5rem;
   padding-bottom: 0.5rem;
-  border-bottom: 2px solid #4c4c4cff;
+  border-bottom: 1px solid #c3c3c3ff;
 
   &:first-child {
     margin-top: 0;
@@ -73,7 +73,7 @@ export default function GuidePage() {
       <main id="main-content">
         {election.researchStatus === 'partial' && (
           <Alert variant="info" className="mb-0 rounded-0 text-center" style={{ backgroundColor: '#ac9999', color: '#fff', border: 'none' }}>
-            Research is in progress! We're starting from the top of the ballot and working our way down.
+            Research is in progress. We're starting from the top of the ballot and working our way down.
           </Alert>
         )}
         <DistrictFinder district={district} onDistrictChange={selectDistrict} />

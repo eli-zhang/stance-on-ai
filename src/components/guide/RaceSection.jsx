@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { Row, Col, Badge } from 'react-bootstrap';
+import { Row, Col } from 'react-bootstrap';
 import CandidateCard from './CandidateCard';
 import { getContestCandidates } from '../../data';
 
@@ -9,16 +9,33 @@ const RaceBlock = styled.div`
 `;
 
 const RaceTitle = styled.h3`
-  font-family: 'Georgia', serif;
-  font-size: 1.25rem;
+  font-family: 'Newsreader', serif;
+  font-size: 1.4rem;
   margin-bottom: 0.5rem;
 `;
 
 const RaceMeta = styled.p`
   color: #666;
-  font-size: 0.875rem;
-  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1rem;
+  font-family: 'Newsreader', serif;
+  font-weight: 300;
   margin-bottom: 1rem;
+`;
+
+const RankedChoiceBadge = styled.span`
+  background-color: #f1f1ef;
+  color: #495057;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 2.5px 7px;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  user-select: none;
+  font-family: 'Google Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin-top: -4px;
 `;
 
 export default function RaceSection({
@@ -51,9 +68,9 @@ export default function RaceSection({
       <RaceTitle>{contest.title}</RaceTitle>
       <RaceMeta>
         {contest.rankedChoice && (
-          <Badge bg="light" text="dark" className="me-2">
+          <RankedChoiceBadge className="me-2">
             Ranked-choice voting
-          </Badge>
+          </RankedChoiceBadge>
         )}
         {contest.seats && `${contest.seats} seats · `}
         {candidates.length} candidate{candidates.length !== 1 ? 's' : ''}

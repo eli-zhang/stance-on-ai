@@ -12,7 +12,6 @@ const Section = styled.section`
 const HelpText = styled.p`
   color: #555;
   margin-bottom: 1.25rem;
-  max-width: 36rem;
 `;
 
 const Link = styled.a`
@@ -29,7 +28,7 @@ export default function DistrictFinder({ district, onDistrictChange }) {
         <SectionTitle number={1}>Find your district</SectionTitle>
         <HelpText>
           {region.name} has {region.supervisorDistricts} supervisor districts.
-          Filter to your district to only see relevant candidates.
+          Filter to your district to see all relevant candidates.
 
           You can find your district <Link href="https://sfelections.org/tools/districts_lookup/" target="_blank" rel="noopener noreferrer">here</Link>.
         </HelpText>

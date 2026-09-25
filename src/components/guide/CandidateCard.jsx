@@ -79,8 +79,8 @@ const HeaderTop = styled.div`
 `;
 
 const Name = styled.h3`
-  font-family: 'Newsreader', Georgia, serif;
-  font-size: 1.2rem;
+  font-family: 'Newsreader', serif;
+  font-size: 1.4rem;
   font-weight: 700;
   margin: 0;
   color: ${(p) => (p.$disabled ? '#767676' : '#212529')};
@@ -305,11 +305,11 @@ const NoStanceText = styled.div`
 `;
 
 const UnresearchedBox = styled.div`
-  padding: 1rem 0.5rem;
-  text-align: center;
+  padding: 0.5rem 0rem;
+  text-align: left;
   color: #6c757d;
   font-size: 0.8125rem;
-  margin-bottom: 1rem;
+  margin-bottom: 0.5rem;
   font-style: italic;
   line-height: 1.45;
   font-family: 'Google Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -348,7 +348,7 @@ const WebsiteLink = styled.a`
 `;
 
 const FullProfileButton = styled.button`
-  background-color: #1a1a2e;
+  background-color: #444453ff;
   color: #ffffff;
   border: none;
   border-radius: 4px;
@@ -558,7 +558,7 @@ export default function CandidateCard({
             No AI Stance Found
           </NoStanceTitle>
           <NoStanceText>
-            No public statements, voting records, or policy positions on AI were found for this candidate.
+            We couldn't find any AI-related public information about this candidate.
           </NoStanceText>
         </NoStanceBox>
       )}
