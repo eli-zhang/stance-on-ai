@@ -1,4 +1,3 @@
-import React from 'react';
 import styled from 'styled-components';
 import { Modal, CloseButton } from 'react-bootstrap';
 import SourceList from '../stances/SourceList';
@@ -403,7 +402,14 @@ function getStanceBadgeColors(stance) {
   return { bg: '#f1f1ef', color: '#495057' };
 }
 
-export default function CandidateModal({ show, onHide, candidate, contest, stance }) {
+export default function CandidateModal({
+  show,
+  onHide,
+  candidate,
+  contest,
+  stance,
+}) {
+
   if (!candidate) return null;
 
   const noteworthyContent =
@@ -520,7 +526,7 @@ export default function CandidateModal({ show, onHide, candidate, contest, stanc
               <NoStanceAlert>
                 <NoStanceAlertTitle>No AI Stance Found</NoStanceAlertTitle>
                 <NoStanceAlertText>
-                  We reviewed this candidate's campaign platform, voting record, and public statements, but found no documented positions or policies on artificial intelligence.
+                  We couldn't find any AI-related public information about this candidate.
                 </NoStanceAlertText>
               </NoStanceAlert>
             </>

@@ -1,23 +1,7 @@
 import React, { useState } from 'react';
 import styled from 'styled-components';
-import { getStance } from '../../data';
+import { getStance, CATEGORIES, getCategoryData } from '../../data';
 import SourceList from '../stances/SourceList';
-
-const CATEGORIES = [
-  { key: 'Superintelligence risks', label: 'Superintelligence risks' },
-  { key: 'Economic displacement', label: 'Economic displacement' },
-  { key: 'Economic growth and datacenters', label: 'Economic growth and datacenters' },
-  { key: 'Generative AI and intellectual property', label: 'Generative AI and IP' },
-  { key: 'Education', label: 'Education' },
-];
-
-function getCategoryData(categories, key) {
-  if (!categories) return null;
-  if (categories[key]) return categories[key];
-  const lower = key.toLowerCase();
-  const foundKey = Object.keys(categories).find((k) => k.toLowerCase() === lower);
-  return foundKey ? categories[foundKey] : null;
-}
 
 function getStanceBadgeColors(stance) {
   const upper = (stance || '').toUpperCase();
@@ -376,6 +360,7 @@ const FullProfileButton = styled.button`
 export default function CandidateCard({
   candidate,
   contest,
+  selectedCategories = [],
   onInfo,
 }) {
   const [expandedCategories, setExpandedCategories] = useState({});
@@ -403,6 +388,14 @@ export default function CandidateCard({
   const isResearched = hasStances || isNoAiStance;
   const isDisabled = !isResearched;
 
+  // Filter categories if issues are selected
+  const isFilterActive = selectedCategories && selectedCategories.length > 0;
+  const displayedCategories = isFilterActive
+    ? presentCategories.filter((cat) => selectedCategories.includes(cat.key))
+    : presentCategories;
+
+  const hasFilteredStances = displayedCategories.length > 0;
+
   const toggleCategory = (key) => {
     setExpandedCategories((prev) => ({
       ...prev,
@@ -428,9 +421,9 @@ export default function CandidateCard({
 
       <Divider />
 
-      {hasStances && (
+      {hasFilteredStances && (
         <CategoriesList>
-          {presentCategories.map((cat) => {
+          {displayedCategories.map((cat) => {
             const isExpanded = Boolean(expandedCategories[cat.key]);
             const badgeColors = getStanceBadgeColors(cat.data.stance);
 
@@ -538,7 +531,7 @@ export default function CandidateCard({
         </CategoriesList>
       )}
 
-      {isNoAiStance && (
+      {!hasFilteredStances && !isDisabled && (
         <NoStanceBox>
           <NoStanceTitle>
             <svg
@@ -555,10 +548,14 @@ export default function CandidateCard({
               <line x1="12" y1="16" x2="12" y2="12" />
               <line x1="12" y1="8" x2="12.01" y2="8" />
             </svg>
-            No AI Stance Found
+            {isNoAiStance
+              ? 'No AI Stance Found'
+              : 'No AI Stance Found for Selected Issues'}
           </NoStanceTitle>
           <NoStanceText>
-            We couldn't find any AI-related public information about this candidate.
+            {isNoAiStance
+              ? "We couldn't find any AI-related public information about this candidate."
+              : "We couldn't find any documented AI stances from this candidate on the selected issues."}
           </NoStanceText>
         </NoStanceBox>
       )}

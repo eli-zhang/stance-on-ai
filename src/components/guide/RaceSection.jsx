@@ -41,6 +41,7 @@ const RankedChoiceBadge = styled.span`
 export default function RaceSection({
   contest,
   filteredCandidates,
+  selectedCategories = [],
   onInfo,
   highlighted,
 }) {
@@ -81,6 +82,7 @@ export default function RaceSection({
             <CandidateCard
               candidate={candidate}
               contest={c || contest}
+              selectedCategories={selectedCategories}
               onInfo={onInfo}
             />
           </Col>

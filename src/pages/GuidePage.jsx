@@ -1,6 +1,6 @@
 import { useMemo, useState, useCallback } from 'react';
 import styled from 'styled-components';
-import { Container, Alert } from 'react-bootstrap';
+import { Container } from 'react-bootstrap';
 import Hero from '../components/guide/Hero';
 import DistrictFinder from '../components/guide/DistrictFinder';
 import SearchBar from '../components/guide/SearchBar';
@@ -34,6 +34,7 @@ const LevelHeading = styled.h3`
 export default function GuidePage() {
   const election = getElection();
   const [searchQuery, setSearchQuery] = useState('');
+  const [selectedCategories, setSelectedCategories] = useState([]);
   const { district, selectDistrict } = useDistrict();
   const [modal, setModal] = useState({
     show: false,
@@ -71,13 +72,18 @@ export default function GuidePage() {
     <>
       <Hero />
       <main id="main-content">
-        {election.researchStatus === 'partial' && (
+        {/* {election.researchStatus === 'partial' && (
           <Alert variant="info" className="mb-0 rounded-0 text-center" style={{ backgroundColor: '#ac9999', color: '#fff', border: 'none' }}>
             Research is in progress. We're starting from the top of the ballot and working our way down.
           </Alert>
-        )}
+        )} */}
         <DistrictFinder district={district} onDistrictChange={selectDistrict} />
-        <SearchBar searchQuery={searchQuery} onSearchChange={setSearchQuery} />
+        <SearchBar
+          searchQuery={searchQuery}
+          onSearchChange={setSearchQuery}
+          selectedCategories={selectedCategories}
+          onCategoriesChange={setSelectedCategories}
+        />
         <RacesSection id="races">
           <Container>
             <SectionTitle number={2}>Review the candidates</SectionTitle>
@@ -92,6 +98,7 @@ export default function GuidePage() {
                       key={contest.id}
                       contest={contest}
                       filteredCandidates={contest.filteredCandidates}
+                      selectedCategories={selectedCategories}
                       onInfo={handleInfo}
                       highlighted={isSupervisorHighlighted(contest)}
                     />

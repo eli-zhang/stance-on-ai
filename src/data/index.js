@@ -50,3 +50,5 @@ export const LEVEL_LABELS = {
   state: 'State & Regional',
   local: 'Local',
 };
+
+export * from './categories';
